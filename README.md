@@ -1,4 +1,4 @@
-# Smart Job Search V.0.1.0
+# Smart Job Search V0.1.0
 
 Smart Job Search 的目標是提供更多客製化的職缺篩選條件。第一版以**中部科學園區核准入區廠商名錄**為基礎，提供 Python 資料蒐集工具和公司搜尋介面原型。
 
