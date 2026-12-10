@@ -1,4 +1,4 @@
-# Smart Job Search V0.2.0
+# Smart Job Search V0.2.1
 
 Smart Job Search 的目標是提供更多客製化的職缺篩選條件。第一版以**中部科學園區核准入區廠商名錄**為基礎，提供 Python 資料蒐集工具和公司搜尋介面原型。
 
@@ -11,6 +11,8 @@ Smart Job Search 的目標是提供更多客製化的職缺篩選條件。第一
 ## 預覽介面
 
 根目錄的 [index.html](index.html) 透過 HTTP 讀取 [兩園區名冊 CSV](data/processed/taichung_park_rosters_2026-12-11.csv)，涵蓋中科臺中園區及南屯精密機械科技創新園區，共 319 筆。名冊未提供產業欄位，因此頁面上的產業篩選目前停用。
+
+選好園區或輸入關鍵字後，按「搜尋」才會更新結果。「清除」會重設篩選條件並清空結果。
 
 在 `smart_job_search` 的上一層目錄執行 `python -m http.server 8000 --bind 127.0.0.1`，再開啟 [http://127.0.0.1:8000/smart_job_search/](http://127.0.0.1:8000/smart_job_search/)。
 

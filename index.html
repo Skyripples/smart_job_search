@@ -22,7 +22,7 @@
       <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱、區域或地址"></label>
       <label>園區<select name="park"><option value="">全部園區</option></select></label>
       <label>產業<select name="industry" disabled><option value="">名冊未提供產業</option></select></label>
-      <div class="actions"><button type="submit">搜尋</button><button type="reset">清除</button></div>
+      <div class="actions"><button type="submit" disabled>搜尋</button><button type="reset">清除</button></div>
     </form>
     <section aria-label="搜尋結果">
       <div class="result-heading"><h2>搜尋結果</h2><span data-count aria-live="polite">載入名冊中…</span></div>
@@ -66,6 +66,7 @@
   #ctsp-directory .theme-toggle[aria-checked="true"] .theme-track { justify-content: flex-end; border-color: var(--accent); background: var(--accent); }
   #ctsp-directory .theme-toggle[aria-checked="true"] .theme-track::before { background: var(--on-accent); }
   #ctsp-directory [type=submit] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+  #ctsp-directory [type=submit]:disabled { opacity: .55; cursor: default; }
   #ctsp-directory .actions { display: flex; gap: 6px; }
   #ctsp-directory .result-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 9px; }
   #ctsp-directory h2 { font-size: 18px; margin: 0; }
@@ -122,8 +123,10 @@
 
   const rosterUrl = "./data/processed/taichung_park_rosters_2026-12-11.csv";
   const form = root.querySelector("form");
+  const searchButton = form.querySelector("[type=submit]");
   const results = root.querySelector("[data-results]");
   const count = root.querySelector("[data-count]");
+  let roster = null;
 
   function parseCsv(text) {
     text = text.replace(/^\uFEFF/, "");
@@ -197,7 +200,18 @@
       results.append(details);
     }
   }
-  form.addEventListener("submit", event => event.preventDefault());
+  function clearResults() {
+    results.replaceChildren();
+    count.textContent = "按搜尋查看公司名錄";
+  }
+
+  form.addEventListener("submit", event => {
+    event.preventDefault();
+    if (roster !== null) render(roster);
+  });
+  form.addEventListener("reset", () => {
+    if (roster !== null) clearResults();
+  });
 
   async function loadRoster() {
     try {
@@ -213,11 +227,9 @@
           select.disabled = false;
         }
       }
-      form.addEventListener("submit", () => render(rows));
-      form.addEventListener("reset", () => setTimeout(() => render(rows), 0));
-      form.elements.park.addEventListener("change", () => render(rows));
-      form.elements.industry.addEventListener("change", () => render(rows));
-      render(rows);
+      roster = rows;
+      clearResults();
+      searchButton.disabled = false;
     } catch (error) {
       count.textContent = "名冊載入失敗";
       const message = element("p", "無法讀取公司名冊 CSV。請確認透過網站開啟，且名冊檔案存在。", "empty");
