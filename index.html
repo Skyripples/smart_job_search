@@ -3,21 +3,21 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>臺中園區公司名錄 | Smart Job Search</title>
+  <title>智慧職缺搜尋 | Smart Job Search</title>
 </head>
 <body>
-<div id="ctsp-directory" aria-label="臺中園區公司名錄">
+<div id="ctsp-directory" aria-label="智慧職缺搜尋">
   <header class="brand">
-    <div>Smart Job Search <span class="brand-section">公司探索</span></div>
-    <button class="theme-toggle cursor-interaction" type="button" role="switch" aria-checked="false">
-      深色模式 <span class="theme-track" aria-hidden="true"></span>
-    </button>
+    <a class="brand-name" href="./">Smart Job Search</a>
+    <div class="brand-tools">
+      <span class="last-updated">資訊更新日期 <time datetime="2026-12-11">2026-12-11</time></span>
+      <button class="theme-toggle cursor-interaction" type="button" role="switch" aria-checked="false">
+        深色模式 <span class="theme-track" aria-hidden="true"></span>
+      </button>
+    </div>
   </header>
   <main>
-    <div class="heading">
-      <h1>臺中園區公司名錄</h1>
-      <p>查找中科臺中園區與南屯精密機械科技創新園區的廠商。</p>
-    </div>
+    <h1>智慧職缺搜尋</h1>
     <form aria-label="公司篩選條件">
       <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱、區域或地址"></label>
       <label>園區<select name="park"><option value="">全部園區</option></select></label>
@@ -28,7 +28,6 @@
       <div class="result-heading"><h2>搜尋結果</h2><span data-count aria-live="polite">載入名冊中…</span></div>
       <div data-results></div>
     </section>
-    <footer>名冊整理日期 2026 年 12 月 11 日</footer>
   </main>
 </div>
 <style>
@@ -51,7 +50,10 @@
   #ctsp-directory[data-theme="light"] { color-scheme: light; }
   #ctsp-directory[data-theme="dark"] { color-scheme: dark; }
   #ctsp-directory .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px clamp(16px, 4vw, 42px); font-weight: 700; background: var(--panel); border-bottom: 1px solid var(--line); }
-  #ctsp-directory .brand-section { margin-inline-start: 12px; color: var(--muted); font-size: .85em; font-weight: 500; }
+  #ctsp-directory .brand-name { color: inherit; font-size: clamp(18px, 3vw, 22px); text-decoration: none; }
+  #ctsp-directory .brand-name:hover { text-decoration: underline; }
+  #ctsp-directory .brand-tools { display: flex; align-items: center; gap: 4px 12px; margin-inline-start: auto; }
+  #ctsp-directory .last-updated { color: var(--muted); font-size: 12px; font-weight: 500; white-space: nowrap; }
   #ctsp-directory main { padding: clamp(16px, 4vw, 42px); }
   #ctsp-directory h1 { font-size: clamp(26px, 5vw, 40px); line-height: 1.2; margin: 0; letter-spacing: -.04em; }
   #ctsp-directory p { margin: 8px 0 0; color: var(--muted); }
@@ -70,7 +72,7 @@
   #ctsp-directory .actions { display: flex; gap: 6px; }
   #ctsp-directory .result-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 9px; }
   #ctsp-directory h2 { font-size: 18px; margin: 0; }
-  #ctsp-directory [data-count], #ctsp-directory footer { color: var(--muted); font-size: 13px; }
+  #ctsp-directory [data-count] { color: var(--muted); font-size: 13px; }
   #ctsp-directory [data-results] { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
   #ctsp-directory details + details { border-top: 1px solid var(--line); }
   #ctsp-directory summary { padding: 12px 16px; cursor: pointer; overflow-wrap: anywhere; }
@@ -81,13 +83,12 @@
   #ctsp-directory dt { color: var(--muted); }
   #ctsp-directory dd { margin: 0; overflow-wrap: anywhere; }
   #ctsp-directory .empty { padding: 16px; margin: 0; }
-  #ctsp-directory footer { margin-top: 14px; }
   @media (max-width: 690px) {
     #ctsp-directory form { grid-template-columns: repeat(2,minmax(0,1fr)); }
     #ctsp-directory .keyword, #ctsp-directory .actions { grid-column: 1 / -1; }
   }
   @media (max-width: 480px) {
-    #ctsp-directory .brand-section { display: none; }
+    #ctsp-directory .brand-tools { flex-direction: column; align-items: flex-end; }
   }
 </style>
 <script>
@@ -202,7 +203,7 @@
   }
   function clearResults() {
     results.replaceChildren();
-    count.textContent = "按搜尋查看公司名錄";
+    count.textContent = "";
   }
 
   form.addEventListener("submit", event => {
