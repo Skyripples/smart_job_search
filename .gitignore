@@ -6,5 +6,6 @@ __pycache__/
 build/
 dist/
 data/raw/*.csv
-data/processed/
+data/processed/*
+!data/processed/taichung_park_rosters_2026-12-11.csv
 
