@@ -1,4 +1,4 @@
-# Smart Job Search V0.1.0
+# Smart Job Search V0.1.1
 
 Smart Job Search 的目標是提供更多客製化的職缺篩選條件。第一版以**中部科學園區核准入區廠商名錄**為基礎，提供 Python 資料蒐集工具和公司搜尋介面原型。
 
@@ -10,7 +10,9 @@ Smart Job Search 的目標是提供更多客製化的職缺篩選條件。第一
 
 ## 預覽介面
 
-下載專案後，以瀏覽器開啟 [design/ctsp-directory.html](design/ctsp-directory.html)。原型內含 10 筆中科公司樣本，可直接試用篩選、展開公司明細和切換深色模式。完整名錄可透過下方的命令列工具下載與查詢。
+下載專案後，以瀏覽器開啟根目錄的 [index.html](index.html)。頁面內含 10 筆中科公司樣本，可直接試用篩選、展開公司明細和切換深色模式。完整名錄可透過下方的命令列工具下載與查詢。
+
+若要測試子目錄網址，請在 `smart_job_search` 的上一層目錄執行 `python -m http.server 8000 --bind 127.0.0.1`，再開啟 [http://127.0.0.1:8000/smart_job_search/](http://127.0.0.1:8000/smart_job_search/)。
 
 ## 資料來源與範圍
 
