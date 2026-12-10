@@ -1,0 +1,169 @@
+<div id="ctsp-directory" aria-label="中科公司名錄介面">
+  <header class="brand">
+    <div>Smart Job Search <span class="brand-section">公司探索</span></div>
+    <button class="theme-toggle cursor-interaction" type="button" role="switch" aria-checked="false">
+      深色模式 <span class="theme-track" aria-hidden="true"></span>
+    </button>
+  </header>
+  <main>
+    <div class="heading">
+      <h1>中科公司名錄</h1>
+      <p>查找中部科學園區核准入區廠商。</p>
+    </div>
+    <form aria-label="公司篩選條件">
+      <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱、區域或地址"></label>
+      <label>園區<select name="park"><option value="">全部園區</option></select></label>
+      <label>產業<select name="industry"><option value="">全部產業</option></select></label>
+      <div class="actions"><button type="submit">搜尋</button><button type="reset">清除</button></div>
+    </form>
+    <section aria-label="搜尋結果">
+      <div class="result-heading"><h2>搜尋結果</h2><span data-count aria-live="polite"></span></div>
+      <div data-results></div>
+    </section>
+    <footer>介面示範 · 10 筆樣本 · 資料期別 2025 年 3 月</footer>
+  </main>
+</div>
+<style>
+  #ctsp-directory {
+    color-scheme: light dark;
+    --surface: light-dark(#f4f7fb,#101823);
+    --panel: light-dark(#fff,#182332);
+    --ink: light-dark(#132240,#edf3ff);
+    --muted: light-dark(#536279,#b4c1d5);
+    --line: light-dark(#d9e2ee,#38485e);
+    --accent: light-dark(#2349b9,#a9bfff);
+    --on-accent: light-dark(#fff,#112049);
+    --tag: light-dark(#eaf0ff,#25395b);
+    background: var(--surface); color: var(--ink); border: 1px solid var(--line);
+    border-radius: 16px; font: 15px/1.55 system-ui, "Microsoft JhengHei", sans-serif;
+  }
+  #ctsp-directory * { box-sizing: border-box; }
+  #ctsp-directory[data-theme="light"] { color-scheme: light; }
+  #ctsp-directory[data-theme="dark"] { color-scheme: dark; }
+  #ctsp-directory .brand { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 12px; padding: 8px 90px 8px 24px; font-weight: 700; background: var(--panel); border-radius: 16px 16px 0 0; border-bottom: 1px solid var(--line); }
+  #ctsp-directory .brand-section { margin-inline-start: 12px; color: var(--muted); font-size: .85em; font-weight: 500; }
+  #ctsp-directory main { padding: clamp(16px, 4vw, 42px); }
+  #ctsp-directory h1 { font-size: clamp(26px, 5vw, 40px); line-height: 1.2; margin: 0; letter-spacing: -.04em; }
+  #ctsp-directory p { margin: 8px 0 0; color: var(--muted); }
+  #ctsp-directory form { display: grid; grid-template-columns: minmax(0, 2fr) repeat(2,minmax(0,1fr)) auto; gap: 12px; align-items: end; margin: 23px 0 26px; }
+  #ctsp-directory label { display: grid; gap: 5px; min-width: 0; font-weight: 600; }
+  #ctsp-directory input, #ctsp-directory select, #ctsp-directory button { min-height: 44px; font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+  #ctsp-directory input, #ctsp-directory select { width: 100%; min-width: 0; }
+  #ctsp-directory button { cursor: pointer; white-space: nowrap; }
+  #ctsp-directory .theme-toggle { display: inline-flex; align-items: center; gap: 8px; margin-inline-start: auto; font-size: 13px; }
+  #ctsp-directory .theme-track { display: inline-flex; align-items: center; width: 30px; height: 18px; padding: 2px; border: 1px solid var(--muted); border-radius: 999px; background: var(--surface); }
+  #ctsp-directory .theme-track::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--muted); }
+  #ctsp-directory .theme-toggle[aria-checked="true"] .theme-track { justify-content: flex-end; border-color: var(--accent); background: var(--accent); }
+  #ctsp-directory .theme-toggle[aria-checked="true"] .theme-track::before { background: var(--on-accent); }
+  #ctsp-directory [type=submit] { background: var(--accent); color: var(--on-accent); border-color: transparent; }
+  #ctsp-directory .actions { display: flex; gap: 6px; }
+  #ctsp-directory .result-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 9px; }
+  #ctsp-directory h2 { font-size: 18px; margin: 0; }
+  #ctsp-directory [data-count], #ctsp-directory footer { color: var(--muted); font-size: 13px; }
+  #ctsp-directory [data-results] { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  #ctsp-directory details + details { border-top: 1px solid var(--line); }
+  #ctsp-directory summary { padding: 12px 16px; cursor: pointer; overflow-wrap: anywhere; }
+  #ctsp-directory .name { font-weight: 650; }
+  #ctsp-directory .tags { display: flex; flex-wrap: wrap; gap: 6px; margin: 5px 0 0 17px; }
+  #ctsp-directory .tag { padding: 2px 8px; border-radius: 6px; background: var(--tag); color: var(--accent); font-size: 12px; }
+  #ctsp-directory dl { margin: 0 16px 12px 33px; display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 5px 12px; font-size: 14px; }
+  #ctsp-directory dt { color: var(--muted); }
+  #ctsp-directory dd { margin: 0; overflow-wrap: anywhere; }
+  #ctsp-directory .empty { padding: 16px; margin: 0; }
+  #ctsp-directory footer { margin-top: 14px; }
+  @media (max-width: 690px) {
+    #ctsp-directory form { grid-template-columns: repeat(2,minmax(0,1fr)); }
+    #ctsp-directory .keyword, #ctsp-directory .actions { grid-column: 1 / -1; }
+  }
+  @media (max-width: 480px) {
+    #ctsp-directory .brand { padding-inline: 12px; }
+    #ctsp-directory .brand-section { display: none; }
+  }
+</style>
+<script>
+(() => {
+  const root = document.getElementById("ctsp-directory");
+  const themeToggle = root.querySelector(".theme-toggle");
+  const systemTheme = window.matchMedia("(prefers-color-scheme: dark)");
+  let preferredTheme;
+
+  function renderTheme() {
+    const dark = preferredTheme ? preferredTheme === "dark" : systemTheme.matches;
+    root.dataset.theme = dark ? "dark" : "light";
+    themeToggle.setAttribute("aria-checked", String(dark));
+  }
+
+  function restoreTheme(state) {
+    const saved = state?.privateContent?.theme;
+    preferredTheme = saved === "light" || saved === "dark" ? saved : undefined;
+    renderTheme();
+  }
+
+  restoreTheme(window.openai?.widgetState);
+  window.addEventListener("openai:set_globals", event => {
+    const state = event.detail?.globals?.widgetState;
+    if (state !== undefined) restoreTheme(state);
+  });
+  systemTheme.addEventListener("change", renderTheme);
+  themeToggle.addEventListener("click", () => {
+    preferredTheme = root.dataset.theme === "dark" ? "light" : "dark";
+    renderTheme();
+    window.openai?.setWidgetState?.({ privateContent: { theme: preferredTheme } })?.catch(() => {});
+  });
+
+  const rows = [
+    ["友達光電股份有限公司台中廠","台中園區","光電","臺中市西屯區中科路1號","04-24608800"],
+    ["台灣美光記憶體股份有限公司","后里園區","積體電路","臺中市后里區三豐路4段369號","04-25218000"],
+    ["元翎精密工業股份有限公司","虎尾園區","精密機械","雲林縣虎尾鎮科虎三路18號","05-6361867"],
+    ["愛民衛材股份有限公司","二林園區","生物技術","彰化縣二林鎮中科二林大道2段68號","04-8819639"],
+    ["百佳泰股份有限公司中科分公司","中興園區","電腦及周邊","南投縣南投市中興路9號","02-26557877"],
+    ["亞崴機電股份有限公司台中分公司","台中園區","精密機械","臺中市西屯區林厝里2鄰科園二路15號","04-24629698"],
+    ["高明精機工業股份有限公司中科分公司","后里園區","精密機械","臺中市后里區后科南路53號","04-25577650"],
+    ["友霖生技醫藥股份有限公司","虎尾園區","生物技術","雲林縣虎尾鎮科虎一路8號","05-6311331"],
+    ["聚泰環保材料科技股份有限公司","二林園區","生物技術","彰化縣二水鄉南通路1段20巷50號","04-879-6000"],
+    ["建維品質驗證股份有限公司","中興園區","電腦及周邊","臺中市大里區新里里永隆路60號1樓","04-24061011"]
+  ];
+  const form = root.querySelector("form");
+  const results = root.querySelector("[data-results]");
+  const count = root.querySelector("[data-count]");
+  for (const [field, index] of [["park",1],["industry",2]]) {
+    for (const value of new Set(rows.map(row => row[index]))) {
+      form.elements[field].add(new Option(value, value));
+    }
+  }
+  const normalize = value => value.normalize("NFKC").toLowerCase().replaceAll("臺","台");
+  function element(tag, value, className) {
+    const node = document.createElement(tag);
+    node.textContent = value;
+    if (className) node.className = className;
+    return node;
+  }
+  function render() {
+    const {keyword, park, industry} = Object.fromEntries(new FormData(form));
+    const terms = normalize(keyword.trim()).split(/\s+/).filter(Boolean);
+    const matches = rows.filter(([name, location, sector, address]) =>
+      (!park || park === location) && (!industry || industry === sector) &&
+      terms.every(term => normalize([name, location, sector, address].join(" ")).includes(term))
+    );
+    count.textContent = `${matches.length} 筆公司`;
+    results.replaceChildren();
+    if (!matches.length) {
+      results.append(element("p","沒有符合條件的公司。試試其他關鍵字或清除篩選。","empty"));
+    }
+    for (const [name, location, sector, address, phone] of matches) {
+      const details = element("details","");
+      const summary = element("summary","");
+      const tags = element("span","","tags");
+      tags.append(element("span",location,"tag"),element("span",sector,"tag"));
+      summary.append(element("span",name,"name"),tags);
+      const info = element("dl","");
+      info.append(element("dt","登錄地址"),element("dd",address),element("dt","電話"),element("dd",phone));
+      details.append(summary,info);
+      results.append(details);
+    }
+  }
+  form.addEventListener("submit", event => { event.preventDefault(); render(); });
+  form.addEventListener("reset", () => setTimeout(render, 0));
+  render();
+})();
+</script>
