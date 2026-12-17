@@ -18,7 +18,12 @@
   </header>
   <main>
     <h1>智慧職缺搜尋</h1>
-    <form aria-label="公司篩選條件">
+    <div class="search-tabs" role="tablist" aria-label="搜尋類型">
+      <button id="companies-tab" type="button" role="tab" aria-selected="true" aria-controls="companies-panel">公司名錄</button>
+      <button id="jobs-tab" type="button" role="tab" aria-selected="false" aria-controls="jobs-panel" tabindex="-1">職缺搜尋</button>
+    </div>
+    <section id="companies-panel" role="tabpanel" aria-labelledby="companies-tab">
+    <form id="company-search" aria-label="公司篩選條件">
       <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱、區域或地址"></label>
       <label>園區<select name="park"><option value="">全部園區</option></select></label>
       <label>產業<select name="industry" disabled><option value="">名冊未提供產業</option></select></label>
@@ -27,6 +32,62 @@
     <section aria-label="搜尋結果">
       <div class="result-heading"><h2>搜尋結果</h2><span data-count aria-live="polite">載入名冊中…</span></div>
       <div data-results></div>
+    </section>
+    </section>
+    <section id="jobs-panel" role="tabpanel" aria-labelledby="jobs-tab" hidden>
+      <form id="job-search" aria-label="職缺篩選條件" inert>
+        <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱或職稱"></label>
+        <label>園區<select name="park">
+          <option value="">全部園區</option>
+          <option value="ctsp">中科臺中園區</option>
+          <option value="nantun">南屯精密園區</option>
+        </select></label>
+        <label>行政區<select name="district"><option value="">全部行政區</option></select></label>
+        <label>工作性質<select name="workType"><option value="">不限工作性質</option></select></label>
+        <label>學歷要求<select name="education"><option value="">不限學歷要求</option></select></label>
+        <label>工作經驗<select name="experience"><option value="">不限工作經驗</option></select></label>
+        <label>工作時間<select name="shift"><option value="">不限工作時間</option></select></label>
+        <label>計薪方式<select name="salaryType">
+          <option value="">不限計薪方式</option>
+          <option value="negotiated">面議／依條件核薪</option>
+        </select></label>
+        <label>薪資下限<input name="salaryMin" type="number" min="0" step="1" inputmode="numeric" placeholder="元（預設月薪）"></label>
+        <label class="check-filter"><input name="confirmed" type="checkbox">僅顯示已確認園區廠址</label>
+        <label class="check-filter"><input name="favoritesOnly" type="checkbox">僅顯示收藏</label>
+        <fieldset class="exclusion-filters">
+          <legend>排除條件</legend>
+          <div class="exclusion-options">
+            <label class="check-filter"><input name="exclude" value="rotation" type="checkbox">排除輪班</label>
+            <label class="check-filter"><input name="exclude" value="night" type="checkbox">排除夜班</label>
+            <label class="check-filter"><input name="exclude" value="rosterLeave" type="checkbox">排除排休</label>
+            <label class="check-filter"><input name="exclude" value="holiday" type="checkbox">排除假日班</label>
+          </div>
+          <label>排除自訂關鍵字<textarea name="excludeKeywords" rows="2" placeholder="多個關鍵字用逗號或換行分隔"></textarea></label>
+        </fieldset>
+        <div class="actions"><button type="submit" disabled>搜尋</button><button type="reset">清除</button></div>
+      </form>
+      <section aria-label="職缺搜尋結果">
+        <div class="result-heading"><h2>職缺搜尋結果</h2><span data-job-count aria-live="polite">載入職缺中…</span></div>
+        <p data-favorite-count aria-live="polite"></p>
+        <p data-job-storage role="status" hidden></p>
+        <p data-job-warning role="status" hidden></p>
+        <div class="job-results" role="region" aria-label="職缺結果表格" tabindex="0">
+          <table data-job-results aria-label="職缺搜尋結果">
+            <thead><tr>
+              <th scope="col">職缺名稱</th>
+              <th scope="col">公司名稱</th>
+              <th scope="col">工作地點（原文）</th>
+              <th scope="col">名冊園區</th>
+              <th scope="col">匹配狀態</th>
+              <th scope="col">期別</th>
+              <th scope="col">廠名</th>
+              <th scope="col">排除條件判定</th>
+              <th scope="col">收藏</th>
+              <th scope="col">職缺連結</th>
+            </tr></thead>
+          </table>
+        </div>
+      </section>
     </section>
   </main>
 </div>
@@ -62,6 +123,18 @@
   #ctsp-directory input, #ctsp-directory select, #ctsp-directory button { min-height: 44px; font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
   #ctsp-directory input, #ctsp-directory select { width: 100%; min-width: 0; }
   #ctsp-directory button { cursor: pointer; white-space: nowrap; }
+  #ctsp-directory .search-tabs { display: flex; gap: 8px; margin-top: 18px; }
+  #ctsp-directory [role=tab][aria-selected=true] { border-color: var(--accent); color: var(--accent); font-weight: 650; }
+  #ctsp-directory #job-search { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  #ctsp-directory #job-search .keyword { grid-column: span 2; }
+  #ctsp-directory .exclusion-filters { grid-column: 1 / -1; min-width: 0; margin: 0; padding: 0 12px 12px; border: 1px solid var(--line); border-radius: 8px; }
+  #ctsp-directory .exclusion-filters legend { padding-inline: 5px; font-weight: 650; }
+  #ctsp-directory .exclusion-options { display: flex; flex-wrap: wrap; gap: 0 16px; margin-bottom: 4px; }
+  #ctsp-directory .exclusion-filters textarea { width: 100%; resize: vertical; font: inherit; padding: 8px 12px; border: 1px solid var(--line); border-radius: 8px; background: var(--panel); color: var(--ink); }
+  #ctsp-directory .exclusion-summary { min-width: 9rem; font-size: 13px; }
+  #ctsp-directory .exclusion-summary p { margin: 0; }
+  #ctsp-directory .check-filter { display: flex; align-items: center; min-height: 44px; gap: 8px; }
+  #ctsp-directory .check-filter input { width: 18px; height: 18px; min-height: 0; margin: 0; accent-color: var(--accent); }
   #ctsp-directory .theme-toggle { display: inline-flex; align-items: center; gap: 8px; margin-inline-start: auto; font-size: 13px; }
   #ctsp-directory .theme-track { display: inline-flex; align-items: center; width: 30px; height: 18px; padding: 2px; border: 1px solid var(--muted); border-radius: 999px; background: var(--surface); }
   #ctsp-directory .theme-track::before { content: ""; width: 12px; height: 12px; border-radius: 50%; background: var(--muted); }
@@ -72,8 +145,19 @@
   #ctsp-directory .actions { display: flex; gap: 6px; }
   #ctsp-directory .result-heading { display: flex; justify-content: space-between; align-items: baseline; gap: 10px; margin-bottom: 9px; }
   #ctsp-directory h2 { font-size: 18px; margin: 0; }
-  #ctsp-directory [data-count] { color: var(--muted); font-size: 13px; }
-  #ctsp-directory [data-results] { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  #ctsp-directory [data-count], #ctsp-directory [data-job-count] { color: var(--muted); font-size: 13px; }
+  #ctsp-directory [data-results], #ctsp-directory .job-results { background: var(--panel); border: 1px solid var(--line); border-radius: 12px; }
+  #ctsp-directory .job-results { overflow-x: auto; }
+  #ctsp-directory .job-results table { border-collapse: collapse; width: 100%; min-width: 940px; }
+  #ctsp-directory .job-results th, #ctsp-directory .job-results td { padding: 10px 12px; text-align: start; vertical-align: top; overflow-wrap: anywhere; }
+  #ctsp-directory .job-results thead { background: var(--surface); }
+  #ctsp-directory .job-results thead th { white-space: nowrap; }
+  #ctsp-directory .job-results tbody { border-top: 1px solid var(--line); }
+  #ctsp-directory .job-results th[scope=rowgroup] { min-width: 10rem; font-weight: 650; }
+  #ctsp-directory .job-results .tag { display: inline-block; }
+  #ctsp-directory [data-job-warning], #ctsp-directory [data-job-storage], #ctsp-directory [data-favorite-count] { margin: 0 0 9px; }
+  #ctsp-directory .favorite-button[aria-pressed=true] { color: var(--accent); border-color: var(--accent); }
+  #ctsp-directory .job-results a { color: var(--accent); white-space: nowrap; }
   #ctsp-directory details + details { border-top: 1px solid var(--line); }
   #ctsp-directory summary { padding: 12px 16px; cursor: pointer; overflow-wrap: anywhere; }
   #ctsp-directory .name { font-weight: 650; }
@@ -86,6 +170,8 @@
   @media (max-width: 690px) {
     #ctsp-directory form { grid-template-columns: repeat(2,minmax(0,1fr)); }
     #ctsp-directory .keyword, #ctsp-directory .actions { grid-column: 1 / -1; }
+    #ctsp-directory #job-search { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    #ctsp-directory #job-search .check-filter { grid-column: 1 / -1; }
   }
   @media (max-width: 480px) {
     #ctsp-directory .brand-tools { flex-direction: column; align-items: flex-end; }
@@ -123,7 +209,7 @@
   });
 
   const rosterUrl = "./data/processed/taichung_park_rosters_2026-12-11.csv";
-  const form = root.querySelector("form");
+  const form = root.querySelector("#company-search");
   const searchButton = form.querySelector("[type=submit]");
   const results = root.querySelector("[data-results]");
   const count = root.querySelector("[data-count]");
@@ -240,6 +326,373 @@
     }
   }
   loadRoster();
+
+  const tabs = [...root.querySelectorAll("[role=tab]")];
+  function activateTab(active, updateUrl = true) {
+    for (const tab of tabs) {
+      const selected = tab === active;
+      tab.setAttribute("aria-selected", String(selected));
+      tab.tabIndex = selected ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !selected;
+    }
+    if (!updateUrl) return;
+    if (active.id === "jobs-tab" && location.hash !== "#jobs") {
+      history.replaceState(history.state, "", "#jobs");
+    } else if (active.id !== "jobs-tab" && location.hash === "#jobs") {
+      history.replaceState(history.state, "", location.pathname + location.search);
+    }
+  }
+  if (location.hash === "#jobs") activateTab(document.getElementById("jobs-tab"), false);
+  for (const [index, tab] of tabs.entries()) {
+    tab.addEventListener("click", () => activateTab(tab));
+    tab.addEventListener("keydown", event => {
+      const targets = {
+        ArrowLeft: (index + tabs.length - 1) % tabs.length,
+        ArrowRight: (index + 1) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1
+      };
+      if (!Object.hasOwn(targets, event.key)) return;
+      event.preventDefault();
+      const target = tabs[targets[event.key]];
+      activateTab(target);
+      target.focus();
+    });
+  }
+
+  const jobsForm = root.querySelector("#job-search");
+  const jobResults = root.querySelector("[data-job-results]");
+  const jobCount = root.querySelector("[data-job-count]");
+  const jobWarning = root.querySelector("[data-job-warning]");
+  const favoriteCount = root.querySelector("[data-favorite-count]");
+  const storageStatus = root.querySelector("[data-job-storage]");
+  const confirmedStatus = "已匹配名冊廠址";
+  const jobFields = jobsForm.elements;
+  const exclusionRules = [
+    {key: "rotation", label: "輪班", pattern: /輪(?:日夜|夜)?班|輪[二三兩123]班|輪替(?:日班?(?:[、和與及]|\/)?夜班|班別)|[二三四234]班[一二三123]輪/g},
+    {key: "night", label: "夜班", pattern: /大夜(?:班)?|晚夜班|夜班|夜間(?:班|工作|值班)|日夜(?:班|輪替)/g},
+    {key: "rosterLeave", label: "排休", pattern: /排休|輪休|(?:依|按)(?:班表|排班)休假|做\d+休\d+/g},
+    {key: "holiday", label: "假日班", pattern: /假日(?:班|排班|值班|輪班|須?上班|工讀)|(?:週末|周末)(?:班|排班|值班|須?上班|工讀)/g}
+  ];
+  const fieldOptions = [
+    ["district", "district"], ["workType", "workType"], ["education", "education"],
+    ["experience", "experience"], ["shift", "shifts"], ["salaryType", "salaryType"]
+  ];
+  const jobFeeds = [
+    {source: "taiwanjobs", park: "ctsp", label: "中科臺中園區", file: "taiwanjobs_ctsp_taichung_matches.json"},
+    {source: "taiwanjobs", park: "nantun", label: "南屯精密園區", file: "taiwanjobs_nantun_matches_enriched.json"}
+  ];
+  const schemaVersion = 1;
+  const storagePrefix = `smart_job_search:job-search:v${schemaVersion}:`;
+  const filterControls = [...jobsForm.querySelectorAll("input[name], select[name], textarea[name]")];
+  const favoriteKeyPattern = /^[a-z0-9-]+:[a-z0-9]+$/i;
+  const favorites = new Set(readJobStorage("favorites", Array.isArray, [])
+    .filter(key => typeof key === "string" && favoriteKeyPattern.test(key)));
+  const savedFilters = readJobStorage("filters", value => value !== null && typeof value === "object" && !Array.isArray(value), {});
+  let jobs = null;
+
+  function showStorageStatus(message) {
+    storageStatus.textContent = message;
+    storageStatus.hidden = false;
+  }
+
+  function readJobStorage(name, isValid, fallback) {
+    let raw;
+    try {
+      raw = localStorage.getItem(storagePrefix + name);
+    } catch {
+      showStorageStatus("瀏覽器儲存無法使用，本次變更僅保留在目前頁面。");
+      return fallback;
+    }
+    if (raw === null) return fallback;
+    try {
+      const saved = JSON.parse(raw);
+      if (saved?.schemaVersion === schemaVersion && isValid(saved.value)) return saved.value;
+    } catch {
+      // A malformed entry is independent of the other stored data.
+    }
+    showStorageStatus("部分本機資料無法還原，已使用預設值。");
+    return fallback;
+  }
+
+  function writeJobStorage(name, value) {
+    try {
+      localStorage.setItem(storagePrefix + name, JSON.stringify({schemaVersion, value}));
+    } catch {
+      showStorageStatus("本次變更無法寫入瀏覽器儲存，重新整理後可能無法還原。");
+    }
+  }
+
+  function saveJobFilters() {
+    const values = {};
+    for (const control of filterControls) {
+      if (control.name === "exclude") {
+        if (control.checked) (values.exclude ??= []).push(control.value);
+      } else {
+        values[control.name] = control.type === "checkbox" ? control.checked : control.value;
+      }
+    }
+    writeJobStorage("filters", values);
+  }
+
+  function restoreJobFilters() {
+    for (const control of filterControls) {
+      if (!Object.hasOwn(savedFilters, control.name)) continue;
+      const value = savedFilters[control.name];
+      if (control.name === "exclude") {
+        control.checked = Array.isArray(value) && value.includes(control.value);
+      } else if (control.type === "checkbox") {
+        control.checked = value === true;
+      } else if (typeof value === "string" &&
+                 (!(control instanceof HTMLSelectElement) || [...control.options].some(option => option.value === value))) {
+        control.value = value;
+      }
+    }
+  }
+
+  function updateFavoriteCount() {
+    favoriteCount.textContent = `收藏 ${favorites.size} 筆`;
+  }
+
+  function setFavoriteButton(button, saved) {
+    button.setAttribute("aria-pressed", String(saved));
+    button.textContent = saved ? "取消收藏" : "加入收藏";
+  }
+
+  updateFavoriteCount();
+
+  function exclusionState(clauses, pattern, schedule = true) {
+    let positive = false;
+    let negative = false;
+    for (const clause of clauses) {
+      for (const match of clause.matchAll(pattern)) {
+        const before = clause.slice(0, match.index).trimEnd();
+        const after = clause.slice(match.index + match[0].length).trimStart();
+        // Propagate negation across lists such as「無須輪班、夜班」.
+        const prefix = before.replace(/(?:(?:輪班|夜班|排休|假日班)\s*[、及與和]\s*)+$/, "");
+        if (/(?:無須|无需|無需|不須|不需|不用|免|不必|毋須|無|不|非)(?:要|安排|配合|採行|採用|採|上|做){0,3}\s*$/.test(prefix) ||
+            /^\s*[:：]?\s*(?:不需要|不適用|無此需求|否|無|免)(?:$|[\s)）])/.test(after)) {
+          negative = true;
+        } else if (!schedule || (!/^(?:津貼|加給|獎金|補貼)/.test(after) &&
+                   !/(?:若為|若需|如需|倘需|如有|若有)\s*$/.test(before))) {
+          positive = true;
+        }
+      }
+    }
+    if (positive && !negative) return "yes";
+    if (negative && !positive) return "no";
+    return "unknown";
+  }
+
+  function escapePattern(term) {
+    return term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+  }
+
+  function jobFilters(job) {
+    const raw = job.source_record ?? {};
+    const district = [job.detail_work_location, job.work_location, raw.CITYNAME]
+      .map(place => String(place ?? "").match(/[\p{Script=Han}]{2,3}[縣市]\s*([\p{Script=Han}]{1,5}?[區鄉鎮市])/u)?.[1])
+      .find(Boolean) ?? "";
+    const shifts = String(raw.WKTIME ?? "").split(/[、，,；;／/]/).map(value => value.trim()).filter(Boolean);
+    if (shifts.some(value => value.includes("輪班"))) shifts.push("輪班");
+    const salaryLabel = String(raw.SALARYCD ?? "").trim();
+    const salaryType = /面議|依.{0,24}核薪/.test(salaryLabel) ? "negotiated" : salaryLabel;
+    const amount = String(raw.NT_L ?? "").normalize("NFKC").replaceAll(",", "").trim();
+    const clauses = [
+      raw.WKTIME, job.work_time, raw.HOLIDAY, raw.HOLIDAY_POLICY, raw.HOLIDAY_SYSTEM, raw.REST_TYPE,
+      raw["休假制度"], job.holiday_policy, job.leave_policy, job.job_title, raw.OCCU_DESC,
+      raw.JOB_DETAIL, job.job_description
+    ].flatMap(value => normalize(String(value ?? "")).split(/[\n。；;，,!?！？]|但是|但須|但需|惟需/))
+      .map(value => value.trim()).filter(Boolean);
+    const exclusions = Object.fromEntries(exclusionRules.map(rule =>
+      [rule.key, exclusionState(clauses, rule.pattern)]
+    ));
+    return {
+      district, shifts, salaryType, clauses, exclusions,
+      workType: String(raw.WK_TYPE ?? "").trim(),
+      education: String(raw.EDGRDESC ?? "").trim(),
+      experience: String(raw.EXPERIENCE ?? "").trim(),
+      salaryMin: salaryType && salaryType !== "negotiated" && /^\d+$/.test(amount) && Number(amount) > 0
+        ? Number(amount) : null
+    };
+  }
+
+  function updateJobOptions() {
+    for (const [name, key] of fieldOptions) {
+      const select = jobFields[name];
+      const options = new Set([...jobs.values()].flatMap(records =>
+        records.flatMap(({fields}) => fields[key])
+      ).filter(Boolean));
+      if (name === "salaryType") options.delete("negotiated");
+      for (const value of [...options].sort((a, b) => a.localeCompare(b, "zh-Hant"))) {
+        select.add(new Option(value, value));
+      }
+    }
+  }
+
+  function renderJobs() {
+    if (jobs === null) return;
+    const formData = new FormData(jobsForm);
+    const filters = Object.fromEntries(formData);
+    const exclusions = formData.getAll("exclude");
+    const excludedKeywords = normalize(filters.excludeKeywords).split(/[、，,；;\n]+/)
+      .map(value => value.trim()).filter(Boolean).map(term => new RegExp(escapePattern(term), "g"));
+    const jobTerms = normalize(filters.keyword).split(/\s+/).filter(Boolean);
+    const minimum = filters.salaryMin && jobFields.salaryMin.validity.valid ? Number(filters.salaryMin) : null;
+    const salaryType = filters.salaryType || (minimum === null ? "" : "月薪");
+    const matches = [];
+    for (const [key, records] of jobs) {
+      if (filters.favoritesOnly && !favorites.has(key)) continue;
+      const scoped = records.filter(({feed, job, fields}) =>
+        (!filters.park || filters.park === feed.park) &&
+        (!filters.confirmed || job.factory_match_status === confirmedStatus) &&
+        (!filters.district || filters.district === fields.district) &&
+        (!filters.workType || filters.workType === fields.workType) &&
+        (!filters.education || filters.education === fields.education) &&
+        (!filters.experience || filters.experience === fields.experience) &&
+        (!filters.shift || fields.shifts.includes(filters.shift)) &&
+        (!salaryType || salaryType === fields.salaryType) &&
+        (minimum === null || (fields.salaryMin !== null && fields.salaryMin >= minimum)) &&
+        jobTerms.every(term => normalize(`${job.company_name} ${job.job_title}`).includes(term))
+      );
+      const excluded = scoped.some(({fields}) =>
+        exclusions.some(key => fields.exclusions[key] === "yes") ||
+        excludedKeywords.some(pattern => exclusionState(fields.clauses, pattern, false) === "yes")
+      );
+      if (scoped.length && !excluded) matches.push({key, records: scoped});
+    }
+    const confirmed = matches.filter(({records}) =>
+      records.some(({job}) => job.factory_match_status === confirmedStatus)
+    ).length;
+    jobCount.textContent = `${matches.length} 筆 · ${confirmed} 筆已確認廠址`;
+    jobResults.replaceChildren(jobResults.tHead);
+    if (!matches.length) {
+      const cell = jobResults.createTBody().insertRow().insertCell();
+      cell.colSpan = jobResults.tHead.rows[0].cells.length;
+      cell.textContent = "沒有符合條件的職缺。";
+      return;
+    }
+    for (const {key, records} of matches) {
+      const {job} = records.find(({job}) => job.factory_match_status === confirmedStatus) ?? records[0];
+      const group = jobResults.createTBody();
+      for (const [index, {feed, fields, job: match}] of records.entries()) {
+        const row = group.insertRow();
+        if (index === 0) {
+          const title = element("th", job.job_title);
+          title.scope = "rowgroup";
+          const company = element("td", job.company_name);
+          const location = element("td", job.detail_work_location || job.work_location || "未提供");
+          for (const cell of [title, company, location]) {
+            cell.rowSpan = records.length;
+            row.append(cell);
+          }
+        }
+        row.insertCell().textContent = feed.label;
+        row.insertCell().append(element("span", match.factory_match_status, "tag"));
+        const isConfirmed = match.factory_match_status === confirmedStatus;
+        row.insertCell().textContent = isConfirmed && match.factory_phase ? match.factory_phase : "—";
+        row.insertCell().textContent = isConfirmed && match.factory_site ? match.factory_site : "—";
+        const notes = row.insertCell();
+        notes.className = "exclusion-summary";
+        for (const [state, label] of [["yes", "有"], ["no", "無"], ["unknown", "未確認"]]) {
+          const items = exclusionRules.filter(rule => fields.exclusions[rule.key] === state).map(rule => rule.label);
+          if (state === "unknown" && excludedKeywords.length && !fields.clauses.length) items.push("自訂關鍵字");
+          if (items.length) notes.append(element("p", `${label}：${items.join("、")}`));
+        }
+        if (index === 0) {
+          const favoriteCell = row.insertCell();
+          favoriteCell.rowSpan = records.length;
+          const button = element("button", "", "favorite-button");
+          button.type = "button";
+          button.setAttribute("aria-label", `收藏 ${job.job_title}`);
+          setFavoriteButton(button, favorites.has(key));
+          button.addEventListener("click", () => {
+            const saved = !favorites.has(key);
+            if (saved) favorites.add(key);
+            else favorites.delete(key);
+            writeJobStorage("favorites", [...favorites]);
+            updateFavoriteCount();
+            if (!saved && jobFields.favoritesOnly.checked) {
+              renderJobs();
+              jobFields.favoritesOnly.focus();
+            } else {
+              setFavoriteButton(button, saved);
+            }
+          });
+          favoriteCell.append(button);
+          const linkCell = row.insertCell();
+          linkCell.rowSpan = records.length;
+          try {
+            const url = new URL(job.job_url);
+            if (url.protocol === "https:" && url.hostname === "job.taiwanjobs.gov.tw") {
+              const link = element("a", "台灣就業通");
+              link.href = url.href;
+              link.setAttribute("aria-label", `在台灣就業通查看 ${job.job_title}`);
+              linkCell.append(link);
+            }
+          } catch {
+            linkCell.textContent = "—";
+          }
+        }
+      }
+    }
+  }
+
+  jobsForm.addEventListener("submit", event => {
+    event.preventDefault();
+    updateAndSaveJobFilters();
+  });
+  function renderJobFilters() {
+    const negotiated = jobFields.salaryType.value === "negotiated";
+    jobFields.salaryMin.disabled = negotiated;
+    if (negotiated) jobFields.salaryMin.value = "";
+    renderJobs();
+  }
+  function updateAndSaveJobFilters() {
+    renderJobFilters();
+    saveJobFilters();
+  }
+  jobsForm.addEventListener("input", updateAndSaveJobFilters);
+  jobsForm.addEventListener("reset", () => setTimeout(updateAndSaveJobFilters, 0));
+
+  async function loadJobs() {
+    const loads = await Promise.allSettled(jobFeeds.map(async feed => {
+      const response = await fetch(`./data/processed/${feed.file}`);
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const report = await response.json();
+      if (report.collection_complete === false || !Array.isArray(report.jobs)) {
+        throw new Error("職缺資料不完整");
+      }
+      return report.jobs.map(job => {
+        const id = String(job.hire_id ?? "").trim() || new URL(job.job_url).searchParams.get("HIRE_ID");
+        if (!id || !/^\d+$/.test(id)) throw new Error("職缺資料缺少有效 ID");
+        return {key: `${feed.source}:${id}`, feed, job, fields: jobFilters(job)};
+      });
+    }));
+    const failed = jobFeeds.filter((_, index) => loads[index].status === "rejected");
+    if (failed.length) {
+      jobWarning.textContent = `無法載入：${failed.map(feed => feed.label).join("、")}。`;
+      jobWarning.hidden = false;
+    }
+    if (failed.length === jobFeeds.length) {
+      jobCount.textContent = "職缺載入失敗";
+      return;
+    }
+    jobs = new Map();
+    for (const load of loads) {
+      if (load.status !== "fulfilled") continue;
+      for (const record of load.value) {
+        if (!jobs.has(record.key)) jobs.set(record.key, []);
+        jobs.get(record.key).push(record);
+      }
+    }
+    updateJobOptions();
+    restoreJobFilters();
+    renderJobFilters();
+    jobsForm.inert = false;
+    jobsForm.querySelector("[type=submit]").disabled = false;
+  }
+  loadJobs();
 })();
 </script>
 </body>

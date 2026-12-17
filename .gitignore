@@ -8,4 +8,7 @@ dist/
 data/raw/*.csv
 data/processed/*
 !data/processed/taichung_park_rosters_2026-12-11.csv
+!data/processed/taiwanjobs_ctsp_taichung_matches.json
+!data/processed/taiwanjobs_nantun_matches_enriched.json
+!data/processed/taiwanjobs_history.sqlite3
 

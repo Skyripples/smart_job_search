@@ -1,4 +1,4 @@
 """Central Taiwan Science Park company collector."""
 
-__version__ = "0.2.2"
+__version__ = "1.0.0"
 
