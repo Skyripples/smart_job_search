@@ -1,7 +1,7 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2026-12-18T22:24:22+00:00",
+  "collected_at": "2026-12-18T23:24:21+00:00",
   "roster_company_count": 183,
   "received_count": 184,
   "limit_reached": false,
@@ -47,7 +47,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -89,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-17T01:16:41+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-17T01:16:41+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +215,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -299,7 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -383,7 +383,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -425,7 +425,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-17T01:16:41+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-17T01:16:41+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -467,7 +467,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -509,8 +509,50 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-17T01:16:41+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-17T01:16:41+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "高偉精密科技股份有限公司",
+      "company_name": "高偉精密科技股份有限公司",
+      "job_title": "操作工",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=78909&HIRE_ID=14891221",
+      "factory_site": "高偉精密科技股份有限公司總廠",
+      "factory_address": "臺中市南屯區精科南路28號",
+      "factory_phase": "二期",
+      "source_record": {
+        "OCCU_DESC": "操作工",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100390",
+        "CJOB_NAME2": "其它機械操作員",
+        "JOB_PERSON": "19",
+        "STOP_DATE": "20261225",
+        "JOB_DETAIL": "機台操作",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "31500",
+        "NT_U": "34965",
+        "EDGRDESC": "不拘",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=78909&HIRE_ID=14891221",
+        "COMPNAME": "高偉精密科技股份有限公司",
+        "TRANDATE": "20261218"
+      },
+      "hire_id": "14891221",
+      "detail_work_location": "台中市南屯區春社里精科南路２８號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
+        "data_updated_at": "2026-12-18T22:25:26+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -551,7 +593,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-18T05:18:14+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -593,50 +635,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "高偉精密科技股份有限公司",
-      "company_name": "高偉精密科技股份有限公司",
-      "job_title": "操作工",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=78909&HIRE_ID=14891221",
-      "factory_site": "高偉精密科技股份有限公司總廠",
-      "factory_address": "臺中市南屯區精科南路28號",
-      "factory_phase": "二期",
-      "source_record": {
-        "OCCU_DESC": "操作工",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100390",
-        "CJOB_NAME2": "其它機械操作員",
-        "JOB_PERSON": "19",
-        "STOP_DATE": "20261225",
-        "JOB_DETAIL": "機台操作",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "31500",
-        "NT_U": "34965",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=78909&HIRE_ID=14891221",
-        "COMPNAME": "高偉精密科技股份有限公司",
-        "TRANDATE": "20261218"
-      },
-      "hire_id": "14891221",
-      "detail_work_location": "台中市南屯區春社里精科南路２８號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-18T22:25:26+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
-        "data_updated_at": "2026-12-18T22:25:26+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -677,7 +677,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T22:25:26+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-18T22:25:26+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -719,7 +719,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -761,7 +761,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -803,7 +803,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -845,7 +845,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -887,7 +887,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -929,7 +929,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-18T05:18:14+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -971,7 +971,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-18T05:18:14+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1013,7 +1013,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1055,7 +1055,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1097,7 +1097,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-17T01:16:41+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1139,7 +1139,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1181,7 +1181,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1223,7 +1223,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1265,7 +1265,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-17T01:16:41+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-17T01:16:41+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1307,7 +1307,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1349,7 +1349,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1391,7 +1391,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1433,14 +1433,14 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-18T22:25:26+00:00",
+        "last_confirmed_at": "2026-12-18T23:25:28+00:00",
         "data_updated_at": "2026-12-10T19:47:20+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2026-12-18T22:25:12+00:00",
+  "detail_verified_at": "2026-12-18T23:25:09+00:00",
   "detail_status_counts": {
     "已匹配名冊廠址": 28,
     "未匹配名冊廠址": 6,
