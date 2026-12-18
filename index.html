@@ -71,7 +71,7 @@
         <p data-favorite-count aria-live="polite"></p>
         <p data-job-storage role="status" hidden></p>
         <p data-job-warning role="status" hidden></p>
-        <div class="job-results" role="region" aria-label="職缺結果表格" tabindex="0">
+        <div class="job-results" role="region" aria-label="職缺結果表格" tabindex="0" hidden>
           <table data-job-results aria-label="職缺搜尋結果">
             <thead><tr>
               <th scope="col">職缺名稱</th>
@@ -362,6 +362,7 @@
 
   const jobsForm = root.querySelector("#job-search");
   const jobResults = root.querySelector("[data-job-results]");
+  const jobResultsRegion = jobResults.closest(".job-results");
   const jobCount = root.querySelector("[data-job-count]");
   const jobWarning = root.querySelector("[data-job-warning]");
   const favoriteCount = root.querySelector("[data-favorite-count]");
@@ -390,6 +391,7 @@
     .filter(key => typeof key === "string" && favoriteKeyPattern.test(key)));
   const savedFilters = readJobStorage("filters", value => value !== null && typeof value === "object" && !Array.isArray(value), {});
   let jobs = null;
+  let submittedJobFilters = null;
 
   function showStorageStatus(message) {
     storageStatus.textContent = message;
@@ -531,14 +533,14 @@
   }
 
   function renderJobs() {
-    if (jobs === null) return;
-    const formData = new FormData(jobsForm);
+    if (jobs === null || submittedJobFilters === null) return;
+    const formData = submittedJobFilters;
     const filters = Object.fromEntries(formData);
     const exclusions = formData.getAll("exclude");
     const excludedKeywords = normalize(filters.excludeKeywords).split(/[、，,；;\n]+/)
       .map(value => value.trim()).filter(Boolean).map(term => new RegExp(escapePattern(term), "g"));
     const jobTerms = normalize(filters.keyword).split(/\s+/).filter(Boolean);
-    const minimum = filters.salaryMin && jobFields.salaryMin.validity.valid ? Number(filters.salaryMin) : null;
+    const minimum = filters.salaryMin ? Number(filters.salaryMin) : null;
     const salaryType = filters.salaryType || (minimum === null ? "" : "月薪");
     const matches = [];
     for (const [key, records] of jobs) {
@@ -565,6 +567,7 @@
       records.some(({job}) => job.factory_match_status === confirmedStatus)
     ).length;
     jobCount.textContent = `${matches.length} 筆 · ${confirmed} 筆已確認廠址`;
+    jobResultsRegion.hidden = false;
     jobResults.replaceChildren(jobResults.tHead);
     if (!matches.length) {
       const cell = jobResults.createTBody().insertRow().insertCell();
@@ -612,7 +615,7 @@
             else favorites.delete(key);
             writeJobStorage("favorites", [...favorites]);
             updateFavoriteCount();
-            if (!saved && jobFields.favoritesOnly.checked) {
+            if (!saved && submittedJobFilters.has("favoritesOnly")) {
               renderJobs();
               jobFields.favoritesOnly.focus();
             } else {
@@ -640,20 +643,28 @@
 
   jobsForm.addEventListener("submit", event => {
     event.preventDefault();
-    updateAndSaveJobFilters();
+    if (jobs === null) return;
+    submittedJobFilters = new FormData(jobsForm);
+    saveJobFilters();
+    renderJobs();
   });
-  function renderJobFilters() {
+  function syncSalaryControl() {
     const negotiated = jobFields.salaryType.value === "negotiated";
     jobFields.salaryMin.disabled = negotiated;
     if (negotiated) jobFields.salaryMin.value = "";
-    renderJobs();
   }
   function updateAndSaveJobFilters() {
-    renderJobFilters();
+    syncSalaryControl();
     saveJobFilters();
   }
   jobsForm.addEventListener("input", updateAndSaveJobFilters);
-  jobsForm.addEventListener("reset", () => setTimeout(updateAndSaveJobFilters, 0));
+  jobsForm.addEventListener("reset", () => {
+    submittedJobFilters = null;
+    jobResults.replaceChildren(jobResults.tHead);
+    jobResultsRegion.hidden = true;
+    jobCount.textContent = "";
+    setTimeout(updateAndSaveJobFilters, 0);
+  });
 
   async function loadJobs() {
     const loads = await Promise.allSettled(jobFeeds.map(async feed => {
@@ -688,7 +699,8 @@
     }
     updateJobOptions();
     restoreJobFilters();
-    renderJobFilters();
+    syncSalaryControl();
+    jobCount.textContent = "";
     jobsForm.inert = false;
     jobsForm.querySelector("[type=submit]").disabled = false;
   }
