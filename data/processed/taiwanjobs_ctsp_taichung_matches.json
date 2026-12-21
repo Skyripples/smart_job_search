@@ -2,7 +2,7 @@
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "postal_code_source": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2010108&city=%E8%87%BA%E4%B8%AD%E5%B8%82&pageType=result",
   "park": "中部科學園區－臺中園區",
-  "collected_at": "2026-12-21T01:20:31+00:00",
+  "collected_at": "2026-12-21T05:36:06+00:00",
   "roster_company_count": 109,
   "roster_site_count": 109,
   "districts": [
@@ -11,7 +11,7 @@
       "zipno": "407",
       "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=407&count=1000&T=CSV",
       "status": "已取得",
-      "received_count": 308,
+      "received_count": 310,
       "limit_reached": false,
       "roster_site_count": 32
     },
@@ -20,18 +20,18 @@
       "zipno": "428",
       "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=428&count=1000&T=CSV",
       "status": "已取得",
-      "received_count": 146,
+      "received_count": 149,
       "limit_reached": false,
       "roster_site_count": 77
     }
   ],
   "collection_complete": true,
   "records_without_hire_id": 0,
-  "unique_received_count": 454,
+  "unique_received_count": 459,
   "matched_company_count": 11,
-  "matched_job_count": 42,
+  "matched_job_count": 43,
   "detail_status_counts": {
-    "已匹配名冊廠址": 27,
+    "已匹配名冊廠址": 28,
     "未匹配名冊廠址": 11,
     "廠區待確認": 4,
     "頁面讀取失敗": 0
@@ -77,7 +77,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -122,7 +122,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -167,7 +167,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -212,7 +212,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -302,7 +302,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -347,7 +347,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -392,7 +392,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -437,7 +437,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -482,7 +482,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -527,7 +527,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -572,7 +572,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -617,7 +617,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -662,7 +662,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -707,52 +707,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
-        "data_updated_at": "2026-12-20T04:56:39+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "台灣懷霖工業股份有限公司",
-      "company_name": "台灣懷霖工業股份有限公司",
-      "job_title": "粉體塗裝技術員 (中科廠)",
-      "work_location": "台中市西屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=27396&HIRE_ID=14815995",
-      "factory_site": "未匹配名冊廠址",
-      "factory_address": "",
-      "factory_phase": "",
-      "source_record": {
-        "OCCU_DESC": "粉體塗裝技術員 (中科廠)",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100117",
-        "CJOB_NAME2": "塗裝技術人員",
-        "JOB_PERSON": "1",
-        "STOP_DATE": "額滿為止",
-        "JOB_DETAIL": "1.金屬表面前置處理、粉體熱風烤爐操作。  2.粉體塗裝設備操作。 3.產品塗裝。  4.機台漆面修補。  5.備有個人專屬3M塗裝防護面具與專用服裝以及完整教育訓練。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** ",
-        "CITYNAME": "台中市西屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "35000",
-        "NT_U": "40000",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=27396&HIRE_ID=14815995",
-        "COMPNAME": "台灣懷霖工業股份有限公司",
-        "TRANDATE": "20261215"
-      },
-      "hire_id": "14815995",
-      "detail_work_location": "台中市西屯區科園二路20號 (中部科學園區)",
-      "factory_park": "",
-      "factory_match_status": "未匹配名冊廠址",
-      "query_districts": [
-        "西屯區"
-      ],
-      "lifecycle": {
-        "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -797,7 +752,52 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-20T04:56:39+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "台灣懷霖工業股份有限公司",
+      "company_name": "台灣懷霖工業股份有限公司",
+      "job_title": "粉體塗裝技術員 (中科廠)",
+      "work_location": "台中市西屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=27396&HIRE_ID=14815995",
+      "factory_site": "未匹配名冊廠址",
+      "factory_address": "",
+      "factory_phase": "",
+      "source_record": {
+        "OCCU_DESC": "粉體塗裝技術員 (中科廠)",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100117",
+        "CJOB_NAME2": "塗裝技術人員",
+        "JOB_PERSON": "1",
+        "STOP_DATE": "額滿為止",
+        "JOB_DETAIL": "1.金屬表面前置處理、粉體熱風烤爐操作。  2.粉體塗裝設備操作。 3.產品塗裝。  4.機台漆面修補。  5.備有個人專屬3M塗裝防護面具與專用服裝以及完整教育訓練。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** ",
+        "CITYNAME": "台中市西屯區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "35000",
+        "NT_U": "40000",
+        "EDGRDESC": "不拘",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=27396&HIRE_ID=14815995",
+        "COMPNAME": "台灣懷霖工業股份有限公司",
+        "TRANDATE": "20261215"
+      },
+      "hire_id": "14815995",
+      "detail_work_location": "台中市西屯區科園二路20號 (中部科學園區)",
+      "factory_park": "",
+      "factory_match_status": "未匹配名冊廠址",
+      "query_districts": [
+        "西屯區"
+      ],
+      "lifecycle": {
+        "first_seen_at": "2026-12-12T14:12:53+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -842,7 +842,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -887,7 +887,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -932,7 +932,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -977,7 +977,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1022,7 +1022,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1046,17 +1046,17 @@
         "CJOB_NAME2": "品管檢驗人員",
         "JOB_PERSON": "6",
         "STOP_DATE": "20270201",
-        "JOB_DETAIL": "1. 半成品各項關鍵品質抽查檢驗，依據公司制定規範做出判定 2. 巡檢製程中各系統運作執行抽查確認落實與正確性 3. 協助主管/工程師整理品質檢驗資料，以使主管/工程師能及時掌握產品品質狀況 4. 負責檢驗儀器設備保養、校正及維護 5. 確認首件檢驗執行與異常反應、及各項品質記錄統計與整理 6. 協助樣品限度製作 7. 支援公司其他事項及主管交辦事項  8. 工作時間：早班：08:00－20:00 / 夜班：20:00－08:00 (三個月輪班一次) 　　　　　　（可配合加班者優先錄取） 9.  薪資與獎金制度： 　　 薪資依學歷、科系及相關工作經歷等綜合評估後核敘 　　 夜班津貼：320元／天 　　 加班另計，並提供獎勵金最高5,500元 　　 績效獎金：依考核表現，隔月發放 　　 考核調薪：最高調整2,000元 月薪：30250元起 (依學歷實際業務或工作執行情形核算) ",
+        "JOB_DETAIL": "1. 半成品各項關鍵品質抽查檢驗，依據公司制定規範做出判定 2. 巡檢製程中各系統運作執行抽查確認落實與正確性 3. 協助主管/工程師整理品質檢驗資料，以使主管/工程師能及時掌握產品品質狀況 4. 負責檢驗儀器設備保養、校正及維護 5. 確認首件檢驗執行與異常反應、及各項品質記錄統計與整理 6. 協助樣品限度製作 7. 支援公司其他事項及主管交辦事項  8. 工作時間：早班：08:00－20:00 / 夜班：20:00－08:00 (三個月輪班一次) 　　　　　　（可配合加班者優先錄取） 9.  薪資與獎金制度： 　　 薪資依學歷、科系及相關工作經歷等綜合評估後核敘 　　 夜班津貼：320元／天 　　 加班另計，並提供獎勵金最高5,500元 　　 績效獎金：依考核表現，隔月發放 　　 考核調薪：最高調整2,000元 月薪：30900元起 (依學歷實際業務或工作執行情形核算) ",
         "CITYNAME": "台中市大雅區",
         "EXPERIENCE": "無",
         "WKTIME": "日班、夜班、輪班四班二輪制",
         "SALARYCD": "月薪",
-        "NT_L": "30250",
+        "NT_L": "30900",
         "NT_U": "-",
         "EDGRDESC": "高中",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1004386&HIRE_ID=14849251",
         "COMPNAME": "永勝光學股份有限公司",
-        "TRANDATE": "20261201"
+        "TRANDATE": "20261221"
       },
       "hire_id": "14849251",
       "detail_work_location": "台中市大雅區科雅二路８號",
@@ -1067,8 +1067,8 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
-        "data_updated_at": "2026-12-20T04:56:39+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-21T05:36:21+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -1112,7 +1112,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1157,7 +1157,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1202,7 +1202,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1247,52 +1247,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
-        "data_updated_at": "2026-12-20T04:56:39+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "和大工業股份有限公司",
-      "company_name": "和大工業股份有限公司中科分公司",
-      "job_title": "採購助理(中科廠)",
-      "work_location": "台中市大雅區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866317",
-      "factory_site": "和大工業股份有限公司中科分公司",
-      "factory_address": "中部科學園區臺中市大雅區科雅路12號",
-      "factory_phase": "",
-      "source_record": {
-        "OCCU_DESC": "採購助理(中科廠)",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "15",
-        "CJOB_NAME1": "物流／運輸／資材",
-        "CJOB2_COUNT": "150306",
-        "CJOB_NAME2": "採購助理",
-        "JOB_PERSON": "2",
-        "STOP_DATE": "額滿為止",
-        "JOB_DETAIL": "1.協助處理採購相關之公司內部行政作業及上級交辦事項。 2.協助與供應商聯繫，追蹤產品交期。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** ",
-        "CITYNAME": "台中市大雅區",
-        "EXPERIENCE": "2年以上",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "33000",
-        "NT_U": "36000",
-        "EDGRDESC": "大學",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866317",
-        "COMPNAME": "和大工業股份有限公司中科分公司",
-        "TRANDATE": "20261208"
-      },
-      "hire_id": "14866317",
-      "detail_work_location": "台中市大雅區秀山里科雅路１２號",
-      "factory_park": "中部科學園區－臺中園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "query_districts": [
-        "大雅區"
-      ],
-      "lifecycle": {
-        "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1337,7 +1292,52 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-20T04:56:39+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "和大工業股份有限公司",
+      "company_name": "和大工業股份有限公司中科分公司",
+      "job_title": "採購助理(中科廠)",
+      "work_location": "台中市大雅區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866317",
+      "factory_site": "和大工業股份有限公司中科分公司",
+      "factory_address": "中部科學園區臺中市大雅區科雅路12號",
+      "factory_phase": "",
+      "source_record": {
+        "OCCU_DESC": "採購助理(中科廠)",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "15",
+        "CJOB_NAME1": "物流／運輸／資材",
+        "CJOB2_COUNT": "150306",
+        "CJOB_NAME2": "採購助理",
+        "JOB_PERSON": "2",
+        "STOP_DATE": "額滿為止",
+        "JOB_DETAIL": "1.協助處理採購相關之公司內部行政作業及上級交辦事項。 2.協助與供應商聯繫，追蹤產品交期。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** ",
+        "CITYNAME": "台中市大雅區",
+        "EXPERIENCE": "2年以上",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "33000",
+        "NT_U": "36000",
+        "EDGRDESC": "大學",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866317",
+        "COMPNAME": "和大工業股份有限公司中科分公司",
+        "TRANDATE": "20261208"
+      },
+      "hire_id": "14866317",
+      "detail_work_location": "台中市大雅區秀山里科雅路１２號",
+      "factory_park": "中部科學園區－臺中園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "query_districts": [
+        "大雅區"
+      ],
+      "lifecycle": {
+        "first_seen_at": "2026-12-12T14:12:53+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1382,7 +1382,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1427,7 +1427,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1472,7 +1472,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1517,7 +1517,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1562,8 +1562,53 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "永勝光學股份有限公司",
+      "company_name": "永勝光學股份有限公司",
+      "job_title": "四班二輪技術助理(固定早班/固定晚班)",
+      "work_location": "台中市大雅區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1004386&HIRE_ID=14849243",
+      "factory_site": "永勝光學股份有限公司",
+      "factory_address": "中部科學園區臺中市大雅區科雅二路8號",
+      "factory_phase": "",
+      "source_record": {
+        "OCCU_DESC": "四班二輪技術助理(固定早班/固定晚班)",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "09",
+        "CJOB_NAME1": "品管／製造／環衛",
+        "CJOB2_COUNT": "090201",
+        "CJOB_NAME2": "工業工程技術員",
+        "JOB_PERSON": "8",
+        "STOP_DATE": "20270201",
+        "JOB_DETAIL": "1.隱形眼鏡製程作業人員，穿著無塵服於無塵室放大鏡目檢、機台包裝及眼鏡滅菌、目檢排片等工作。 夜班津貼320元/天；出勤獎勵金津貼最高5,500元；考核後調薪最高2,000元 2. 此工作部分站點須負重約10公斤 3. 需配合加班。 4. 上班時間：早班：08:00-20:00  晚班20:00-08:00 5. 實際薪資依學歷、科系、相關工作經歷等綜合評估後核敘 6. 績效獎金-每季依考核表現核發。 月薪：31,000元起 (依實際業務或工作執行情形核算) ",
+        "CITYNAME": "台中市大雅區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班、夜班",
+        "SALARYCD": "月薪",
+        "NT_L": "31000",
+        "NT_U": "-",
+        "EDGRDESC": "高中",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1004386&HIRE_ID=14849243",
+        "COMPNAME": "永勝光學股份有限公司",
+        "TRANDATE": "20261221"
+      },
+      "hire_id": "14849243",
+      "detail_work_location": "台中市大雅區科雅二路８號",
+      "factory_park": "中部科學園區－臺中園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "query_districts": [
+        "大雅區"
+      ],
+      "lifecycle": {
+        "first_seen_at": "2026-12-21T05:36:21+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-21T05:36:21+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -1607,7 +1652,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1641,7 +1686,7 @@
         "EDGRDESC": "高中",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1004386&HIRE_ID=14876541",
         "COMPNAME": "永勝光學股份有限公司",
-        "TRANDATE": "20261211"
+        "TRANDATE": "20261221"
       },
       "hire_id": "14876541",
       "detail_work_location": "台中市大雅區科雅二路８號",
@@ -1652,8 +1697,8 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
-        "data_updated_at": "2026-12-20T04:56:39+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-21T05:36:21+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -1697,7 +1742,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1742,7 +1787,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1787,7 +1832,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1811,17 +1856,17 @@
         "CJOB_NAME2": "製程技術員",
         "JOB_PERSON": "7",
         "STOP_DATE": "20270201",
-        "JOB_DETAIL": "1. 中文全自動機台生產操作，半成品檢測、機台清潔維護、機臺設備修繕及零件更換、數量核對、報表填寫、放大鏡目檢、樣品打樣工作、檢驗加工…..等。 2. 工作時間：08:00~20:00/20:00~08:00(三個月輪早晚)依班表上班。 3. 穿著無塵服.手套.口罩於無塵室從事作業，更換化學品充填物，不必接觸強酸強鹼危險溶劑，環境單純。 4. 需配合加班。  月薪： 30,250元起 (依實際業務或工作執行情形核算)  ",
+        "JOB_DETAIL": "1. 中文全自動機台生產操作，半成品檢測、機台清潔維護、機臺設備修繕及零件更換、數量核對、報表填寫、放大鏡目檢、樣品打樣工作、檢驗加工…..等。 2. 工作時間：08:00~20:00/20:00~08:00(三個月輪早晚)依班表上班。 3. 穿著無塵服.手套.口罩於無塵室從事作業，更換化學品充填物，不必接觸強酸強鹼危險溶劑，環境單純。 4. 需配合加班。  月薪： 30,900元起 (依實際業務或工作執行情形核算)  ",
         "CITYNAME": "台中市大雅區",
         "EXPERIENCE": "無",
         "WKTIME": "日班、夜班、輪班四班二輪制",
         "SALARYCD": "月薪",
-        "NT_L": "30250",
+        "NT_L": "30900",
         "NT_U": "-",
         "EDGRDESC": "高中",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1004386&HIRE_ID=14849235",
         "COMPNAME": "永勝光學股份有限公司",
-        "TRANDATE": "20261201"
+        "TRANDATE": "20261221"
       },
       "hire_id": "14849235",
       "detail_work_location": "台中市大雅區科雅二路８號",
@@ -1832,7 +1877,52 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
+        "data_updated_at": "2026-12-21T05:36:21+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "和大工業股份有限公司",
+      "company_name": "和大工業股份有限公司中科分公司",
+      "job_title": "乙級職業安全管理師/職業衛生管理師-(中科廠)",
+      "work_location": "台中市大雅區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866297",
+      "factory_site": "和大工業股份有限公司中科分公司",
+      "factory_address": "中部科學園區臺中市大雅區科雅路12號",
+      "factory_phase": "",
+      "source_record": {
+        "OCCU_DESC": "乙級職業安全管理師/職業衛生管理師-(中科廠)",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "09",
+        "CJOB_NAME1": "品管／製造／環衛",
+        "CJOB2_COUNT": "090301",
+        "CJOB_NAME2": "職業安全衛生人員",
+        "JOB_PERSON": "2",
+        "STOP_DATE": "額滿為止",
+        "JOB_DETAIL": "1. 建立、修訂及執行專案相關安全衛生政策、計畫、程序書及標準。 2. 擬定各項安全衛生管理辦法，並負責安全衛生系統管理相關業務。 3. 職安管理系統的建置與推動。(ISO45001) 4. 召開勞工安全委員會，檢討安全事件。 5.辦理職業安全衛生相關教育訓練。 6.處理突發之職業安全衛生事宜、勞動檢查溝通等。 7 其他主管交辦事項。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** 月薪：35000元起 (依個人資歷或績效而異） ",
+        "CITYNAME": "台中市大雅區",
+        "EXPERIENCE": "1年以上",
+        "WKTIME": "日班",
+        "SALARYCD": "依學經歷、證照核薪(每月經常性薪資達4萬元以上)",
+        "NT_L": "-",
+        "NT_U": "-",
+        "EDGRDESC": "大學",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866297",
+        "COMPNAME": "和大工業股份有限公司中科分公司",
+        "TRANDATE": "20261208"
+      },
+      "hire_id": "14866297",
+      "detail_work_location": "台中市大雅區秀山里科雅路１２號",
+      "factory_park": "中部科學園區－臺中園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "query_districts": [
+        "大雅區"
+      ],
+      "lifecycle": {
+        "first_seen_at": "2026-12-12T14:12:53+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1877,52 +1967,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-17T01:16:41+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
-        "data_updated_at": "2026-12-20T04:56:39+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "和大工業股份有限公司",
-      "company_name": "和大工業股份有限公司中科分公司",
-      "job_title": "乙級職業安全管理師/職業衛生管理師-(中科廠)",
-      "work_location": "台中市大雅區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866297",
-      "factory_site": "和大工業股份有限公司中科分公司",
-      "factory_address": "中部科學園區臺中市大雅區科雅路12號",
-      "factory_phase": "",
-      "source_record": {
-        "OCCU_DESC": "乙級職業安全管理師/職業衛生管理師-(中科廠)",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "09",
-        "CJOB_NAME1": "品管／製造／環衛",
-        "CJOB2_COUNT": "090301",
-        "CJOB_NAME2": "職業安全衛生人員",
-        "JOB_PERSON": "2",
-        "STOP_DATE": "額滿為止",
-        "JOB_DETAIL": "1. 建立、修訂及執行專案相關安全衛生政策、計畫、程序書及標準。 2. 擬定各項安全衛生管理辦法，並負責安全衛生系統管理相關業務。 3. 職安管理系統的建置與推動。(ISO45001) 4. 召開勞工安全委員會，檢討安全事件。 5.辦理職業安全衛生相關教育訓練。 6.處理突發之職業安全衛生事宜、勞動檢查溝通等。 7 其他主管交辦事項。 ※誠摯邀約有誠意面試者再投遞履歷    ***請詳填履歷完整*** 月薪：35000元起 (依個人資歷或績效而異） ",
-        "CITYNAME": "台中市大雅區",
-        "EXPERIENCE": "1年以上",
-        "WKTIME": "日班",
-        "SALARYCD": "依學經歷、證照核薪(每月經常性薪資達4萬元以上)",
-        "NT_L": "-",
-        "NT_U": "-",
-        "EDGRDESC": "大學",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=1059171&HIRE_ID=14866297",
-        "COMPNAME": "和大工業股份有限公司中科分公司",
-        "TRANDATE": "20261208"
-      },
-      "hire_id": "14866297",
-      "detail_work_location": "台中市大雅區秀山里科雅路１２號",
-      "factory_park": "中部科學園區－臺中園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "query_districts": [
-        "大雅區"
-      ],
-      "lifecycle": {
-        "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-21T01:22:43+00:00",
+        "last_confirmed_at": "2026-12-21T05:36:21+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
