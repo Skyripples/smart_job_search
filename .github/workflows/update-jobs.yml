@@ -16,13 +16,14 @@ jobs:
   update:
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 35
     permissions:
       contents: write
     env:
       DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
       CTSP_FEED: data/processed/taiwanjobs_ctsp_taichung_matches.json
       NANTUN_FEED: data/processed/taiwanjobs_nantun_matches_enriched.json
+      CITY_FEED: data/processed/taiwanjobs_taichung_company_matches_tax_id.json
       HISTORY_DB: data/processed/taiwanjobs_history.sqlite3
     steps:
       - name: Check out the latest default branch
@@ -38,16 +39,52 @@ jobs:
       - name: Install project
         run: python -m pip install .
 
-      - name: Refresh both park feeds
+      - name: Select Taipei tax month
+        id: tax_month
+        shell: bash
+        run: printf 'value=%s\n' "$(TZ=Asia/Taipei date +%Y-%m)" >> "$GITHUB_OUTPUT"
+
+      - name: Restore monthly tax dataset
+        id: tax_cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/taiwanjobs/tax
+          key: taiwanjobs-tax-v1-${{ steps.tax_month.outputs.value }}
+
+      - name: Restore employer lookup cache
+        id: employer_cache
+        uses: actions/cache/restore@v4
+        with:
+          path: .cache/taiwanjobs/employers.json
+          key: taiwanjobs-employers-v1-${{ github.run_id }}-${{ github.run_attempt }}
+          restore-keys: taiwanjobs-employers-v1-
+
+      - name: Refresh Taichung and both park feeds
         id: refresh
         shell: bash
+        env:
+          TAX_MONTH: ${{ steps.tax_month.outputs.value }}
         run: |
           report="$RUNNER_TEMP/taiwanjobs-update.json"
-          git ls-files --error-unmatch -- "$CTSP_FEED" "$NANTUN_FEED" "$HISTORY_DB"
+          git ls-files --error-unmatch -- "$CITY_FEED" "$CTSP_FEED" "$NANTUN_FEED" "$HISTORY_DB"
           status=0
-          python -X utf8 -m smart_job_search.taiwanjobs_update > "$report" || status=$?
+          python -X utf8 -m smart_job_search.taiwanjobs_daily --tax-month "$TAX_MONTH" > "$report" || status=$?
           cat "$report"
           exit "$status"
+
+      - name: Save monthly tax dataset
+        if: ${{ !cancelled() && steps.tax_cache.outputs.cache-hit != 'true' && hashFiles('.cache/taiwanjobs/tax/tax-month.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/taiwanjobs/tax
+          key: ${{ steps.tax_cache.outputs.cache-primary-key }}
+
+      - name: Save employer lookup cache
+        if: ${{ !cancelled() && steps.employer_cache.outputs.cache-hit != 'true' && hashFiles('.cache/taiwanjobs/employers.json') != '' }}
+        uses: actions/cache/save@v4
+        with:
+          path: .cache/taiwanjobs/employers.json
+          key: ${{ steps.employer_cache.outputs.cache-primary-key }}
 
       - name: Write Actions summary
         if: always()
@@ -61,45 +98,48 @@ jobs:
 
           path = Path(os.environ["RUNNER_TEMP"]) / "taiwanjobs-update.json"
           try:
-              report = json.loads(path.read_text(encoding="utf-8"))
+              report = json.loads(path.read_text(encoding="utf-8-sig"))
           except (OSError, ValueError):
               report = {}
 
           success = os.environ["REFRESH_OUTCOME"] == "success" and report.get("status") == "updated"
           counts = report.get("changes") or {}
+          districts = report.get("districts") or []
+          completed_districts = sum(item.get("received_count") is not None and not item.get("limit_reached") for item in districts)
+          rate = report.get("city_company_match_rate")
+          parks = report.get("parks") or {}
           print("## 台灣就業通職缺更新\n")
-          print("兩園區更新完成。\n" if success else "更新未完成，本次保留前次有效資料。\n")
-          print("| 項目 | 筆數 |")
+          print("全市及兩園區更新完成。\n" if success else "更新未完成，本次保留前次有效資料。\n")
+          print("| 項目 | 結果 |")
           print("| --- | ---: |")
           rows = [
+              ("行政區取得且未達上限", f"{completed_districts}/29" if districts else None),
+              ("全市職缺", report.get("city_job_count")),
+              ("全市公司匹配率（按職缺）", f"{rate:.2%}" if rate is not None else None),
+              ("中科臺中園區職缺", parks.get("ctsp", {}).get("jobs")),
+              ("南屯精密園區職缺", parks.get("nantun", {}).get("jobs")),
               ("新增", counts.get("added")),
               ("異動", counts.get("changed")),
               ("持續刊登", counts.get("continued")),
               ("新列為疑似下架", counts.get("suspected_removed")),
-              ("目前職缺總數", report.get("active_count")),
+              ("耗時（秒）", report.get("elapsed_seconds")),
           ]
           for label, value in rows:
               print(f"| {label} | {value if value is not None else '—'} |")
+          if report.get("issues"):
+              print()
+              for issue in report["issues"]:
+                  print(f"- {' '.join(issue.splitlines())}")
           PY
-
-      - name: Commit verified data and history
-        if: success() && steps.refresh.outcome == 'success'
-        shell: bash
-        run: |
-          git config user.name 'github-actions[bot]'
-          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- "$CTSP_FEED" "$NANTUN_FEED" "$HISTORY_DB"
-          if ! git diff --cached --quiet; then
-            git commit -m "chore: refresh TaiwanJobs data and history"
-            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
-          fi
 
       - name: Prepare site files
         shell: bash
         run: |
           site="$RUNNER_TEMP/smart-job-search-site"
           install -D index.html "$site/index.html"
-          for file in data/processed/taichung_park_rosters_2026-12-11.csv "$CTSP_FEED" "$NANTUN_FEED"; do
+          for file in \
+            data/processed/taichung_park_rosters_2026-12-11.csv \
+            "$CITY_FEED" "$CTSP_FEED" "$NANTUN_FEED"; do
             install -D "$file" "$site/$file"
           done
 
@@ -107,6 +147,18 @@ jobs:
         uses: actions/upload-pages-artifact@v4
         with:
           path: ${{ runner.temp }}/smart-job-search-site
+
+      - name: Commit verified data and history
+        if: success() && steps.refresh.outcome == 'success'
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- "$CITY_FEED" "$CTSP_FEED" "$NANTUN_FEED" "$HISTORY_DB"
+          if ! git diff --cached --quiet; then
+            git commit -m "chore: refresh TaiwanJobs data and history"
+            git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"
+          fi
 
   deploy:
     needs: update

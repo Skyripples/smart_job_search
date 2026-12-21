@@ -25,6 +25,10 @@ DEFAULT_ROSTER = Path("data/processed/taichung_park_rosters_2026-12-11.csv")
 DEFAULT_OUTPUT = Path("data/processed/taiwanjobs_nantun_matches.json")
 ROSTER_FIELDS = {"園區", "期別", "公司名稱", "園區廠址"}
 JOB_FIELDS = {"COMPNAME", "OCCU_DESC", "CITYNAME", "URL_QUERY"}
+LIST_FIELDS = JOB_FIELDS | {
+    "WK_TYPE", "CJOB1_COUNT", "CJOB_NAME1", "CJOB2_COUNT", "CJOB_NAME2", "JOB_PERSON", "STOP_DATE",
+    "JOB_DETAIL", "EXPERIENCE", "WKTIME", "SALARYCD", "NT_L", "NT_U", "EDGRDESC", "TRANDATE",
+}
 UNCONFIRMED = "廠區待確認"
 
 
@@ -63,10 +67,10 @@ def load_roster(path: Path, park: str = NANTUN, *, name_key=company_key) -> dict
     return dict(companies)
 
 
-def load_jobs(raw: bytes) -> list[dict[str, str]]:
+def load_jobs(raw: bytes, *, required_fields: set[str] = JOB_FIELDS) -> list[dict[str, str]]:
     reader = csv.reader(io.StringIO(decode_csv(raw), newline=""), strict=True)
     header = [re.split(r"[（(]", name, maxsplit=1)[0].strip() for name in next(reader, ())]
-    if not JOB_FIELDS.issubset(header) or len(header) != len(set(header)):
+    if not required_fields.issubset(header) or len(header) != len(set(header)):
         raise ValueError("WebService 回應缺少職缺 CSV 欄位")
     jobs = []
     for row in reader:
@@ -118,21 +122,22 @@ def district_url(zipno: str) -> str:
     return f"{SERVICE_URL}?{urlencode({'zipno': zipno, 'count': LIMIT, 'T': 'CSV'})}"
 
 
-def fetch_job_rows(url: str) -> list[dict[str, str]]:
+def fetch_job_rows(url: str, *, required_fields: set[str] = JOB_FIELDS) -> list[dict[str, str]]:
     raw = download(url, timeout=30)
     if "勞動力發展署系統維護公告".encode("utf-8") in raw[:4096]:
         raise ValueError("WebService 回傳勞動力發展署系統維護公告")
-    return load_jobs(raw)
+    return load_jobs(raw, required_fields=required_fields)
 
 
 def hire_id(url: str) -> str:
     return parse_qs(urlsplit(url.strip()).query).get("HIRE_ID", [""])[0]
 
 
-def collect_nantun(roster_path: Path) -> dict:
+def collect_nantun(roster_path: Path, jobs: list[dict[str, str]] | None = None) -> dict:
     roster = load_roster(roster_path)
     url = district_url(ZIPNO)
-    jobs = fetch_job_rows(url)
+    if jobs is None:
+        jobs = fetch_job_rows(url)
     matches = match_jobs(jobs, roster)
     missing_ids = sum(not hire_id(job["URL_QUERY"]).isdecimal() for job in jobs)
     return {

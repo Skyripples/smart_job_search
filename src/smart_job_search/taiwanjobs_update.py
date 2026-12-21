@@ -7,7 +7,7 @@ import csv
 import json
 import sqlite3
 from concurrent.futures import ThreadPoolExecutor
-from contextlib import closing
+from contextlib import closing, contextmanager
 from datetime import datetime, timezone
 from pathlib import Path
 from uuid import uuid4
@@ -49,7 +49,12 @@ def observations(feeds: dict[str, dict]) -> dict[str, dict]:
             parks = observed.setdefault(key, {"parks": {}})["parks"]
             if park in parks:
                 raise ValueError(f"{park} 有重複職缺 ID：{key}")
-            parks[park] = {field: value for field, value in job.items() if field not in ("lifecycle", "query_districts")}
+            record = {field: value for field, value in job.items() if field not in ("lifecycle", "query_districts")}
+            if "employer_tax_id_lookup" in record:
+                record["employer_tax_id_lookup"] = {
+                    field: value for field, value in record["employer_tax_id_lookup"].items() if field != "checked_at"
+                }
+            parks[park] = record
     return observed
 
 
@@ -143,8 +148,9 @@ def seed_feeds(data_dir: Path) -> dict:
     return feeds
 
 
-def publish_feeds(data_dir: Path, feeds: dict) -> None:
-    payloads = {data_dir / filename: dumps(feeds[park]).encode("utf-8") for park, filename in FEEDS.items()}
+@contextmanager
+def publish_transaction(data_dir: Path, feeds: dict, files: dict[str, str]):
+    payloads = {data_dir / filename: dumps(feeds[park]).encode("utf-8") for park, filename in files.items()}
     originals = {}
     for path in payloads:
         try:
@@ -156,13 +162,19 @@ def publish_feeds(data_dir: Path, feeds: dict) -> None:
         for path, payload in payloads.items():
             _atomic_write(path, payload)
             written.append(path)
-    except OSError:
+        yield
+    except BaseException:
         for path in reversed(written):
             if originals[path] is None:
                 path.unlink()
             else:
                 _atomic_write(path, originals[path])
         raise
+
+
+def publish_feeds(data_dir: Path, feeds: dict) -> None:
+    with publish_transaction(data_dir, feeds, FEEDS):
+        pass
 
 
 def update(data_dir: Path, roster_path: Path) -> dict:

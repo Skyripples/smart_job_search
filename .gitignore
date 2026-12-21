@@ -3,12 +3,16 @@ __pycache__/
 *.egg-info/
 .pytest_cache/
 .venv/
+.cache/taiwanjobs/
 build/
 dist/
 data/raw/*.csv
+data/raw/BGMOPEN1.zip
+data/raw/BGMOPEN1.zip.tmp
 data/processed/*
 !data/processed/taichung_park_rosters_2026-12-11.csv
 !data/processed/taiwanjobs_ctsp_taichung_matches.json
 !data/processed/taiwanjobs_nantun_matches_enriched.json
+!data/processed/taiwanjobs_taichung_company_matches_tax_id.json
 !data/processed/taiwanjobs_history.sqlite3
 

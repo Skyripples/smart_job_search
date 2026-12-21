@@ -80,7 +80,7 @@ def _download_with_curl(url: str, timeout: int) -> bytes:
             str(output),
             url,
         ]
-        completed = subprocess.run(command, capture_output=True, text=True, check=False)
+        completed = subprocess.run(command, capture_output=True, text=True, errors="replace", check=False)
         if completed.returncode != 0:
             detail = completed.stderr.strip() or f"curl exit code {completed.returncode}"
             raise CollectionError(f"官方資料下載失敗：{detail}")

@@ -56,7 +56,7 @@ def get_district(district: str, roster_count: int) -> tuple[dict, list[dict[str,
     return report, jobs
 
 
-def collect(roster_path: Path) -> dict:
+def collect(roster_path: Path, district_data: dict[str, tuple[dict, list[dict[str, str]]]] | None = None) -> dict:
     roster = load_roster(roster_path, CTSP, name_key=ctsp_name_key)
     districts = district_counts(roster)
     summaries = []
@@ -64,7 +64,11 @@ def collect(roster_path: Path) -> dict:
     districts_by_id = {}
     missing_ids = 0
     for district in sorted(districts, key=DISTRICT_ZIP.__getitem__):
-        summary, jobs = get_district(district, districts[district])
+        if district_data is None:
+            summary, jobs = get_district(district, districts[district])
+        else:
+            shared, jobs = district_data[district]
+            summary = {**shared, "roster_site_count": districts[district]}
         summaries.append(summary)
         for job in jobs:
             job_id = hire_id(job["URL_QUERY"])

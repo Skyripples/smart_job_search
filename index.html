@@ -38,6 +38,7 @@
       <form id="job-search" aria-label="職缺篩選條件" inert>
         <label class="keyword">關鍵字<input name="keyword" type="search" placeholder="輸入公司名稱或職稱"></label>
         <label>園區<select name="park">
+          <option value="taichung" selected>全臺中市</option>
           <option value="">全部園區</option>
           <option value="ctsp">中科臺中園區</option>
           <option value="nantun">南屯精密園區</option>
@@ -71,6 +72,14 @@
         <p data-favorite-count aria-live="polite"></p>
         <p data-job-storage role="status" hidden></p>
         <p data-job-warning role="status" hidden></p>
+        <nav class="job-pagination" aria-label="職缺結果分頁" data-job-pagination hidden>
+          <label>每頁筆數<select data-job-page-size>
+            <option value="20">20</option><option value="50">50</option><option value="100">100</option>
+          </select></label>
+          <button type="button" data-job-prev>上一頁</button>
+          <span data-job-page-info aria-live="polite"></span>
+          <button type="button" data-job-next>下一頁</button>
+        </nav>
         <div class="job-results" role="region" aria-label="職缺結果表格" tabindex="0" hidden>
           <table data-job-results aria-label="職缺搜尋結果">
             <thead><tr>
@@ -78,7 +87,7 @@
               <th scope="col">公司名稱</th>
               <th scope="col">工作地點（原文）</th>
               <th scope="col">名冊園區</th>
-              <th scope="col">匹配狀態</th>
+              <th scope="col">廠址匹配狀態</th>
               <th scope="col">期別</th>
               <th scope="col">廠名</th>
               <th scope="col">排除條件判定</th>
@@ -155,6 +164,13 @@
   #ctsp-directory .job-results tbody { border-top: 1px solid var(--line); }
   #ctsp-directory .job-results th[scope=rowgroup] { min-width: 10rem; font-weight: 650; }
   #ctsp-directory .job-results .tag { display: inline-block; }
+  #ctsp-directory .job-pagination:not([hidden]) { display: flex; flex-wrap: wrap; gap: 8px 12px; align-items: center; margin-bottom: 12px; }
+  #ctsp-directory .job-pagination label { display: flex; align-items: center; }
+  #ctsp-directory .job-pagination select { width: auto; }
+  #ctsp-directory .job-pagination button:disabled { opacity: .55; cursor: default; }
+  #ctsp-directory .job-company-details { min-width: 12rem; }
+  #ctsp-directory .job-company-details summary { padding: 4px 0; color: var(--accent); font-size: 13px; }
+  #ctsp-directory .job-company-details dl { margin: 4px 0; min-width: 15rem; }
   #ctsp-directory [data-job-warning], #ctsp-directory [data-job-storage], #ctsp-directory [data-favorite-count] { margin: 0 0 9px; }
   #ctsp-directory .favorite-button[aria-pressed=true] { color: var(--accent); border-color: var(--accent); }
   #ctsp-directory .job-results a { color: var(--accent); white-space: nowrap; }
@@ -365,6 +381,11 @@
   const jobResultsRegion = jobResults.closest(".job-results");
   const jobCount = root.querySelector("[data-job-count]");
   const jobWarning = root.querySelector("[data-job-warning]");
+  const jobPagination = root.querySelector("[data-job-pagination]");
+  const jobPageSize = jobPagination.querySelector("[data-job-page-size]");
+  const jobPrevious = jobPagination.querySelector("[data-job-prev]");
+  const jobNext = jobPagination.querySelector("[data-job-next]");
+  const jobPageInfo = jobPagination.querySelector("[data-job-page-info]");
   const favoriteCount = root.querySelector("[data-favorite-count]");
   const storageStatus = root.querySelector("[data-job-storage]");
   const confirmedStatus = "已匹配名冊廠址";
@@ -379,9 +400,11 @@
     ["district", "district"], ["workType", "workType"], ["education", "education"],
     ["experience", "experience"], ["shift", "shifts"], ["salaryType", "salaryType"]
   ];
+  const cityFeed = {label: "全臺中市", file: "taiwanjobs_taichung_company_matches_tax_id.json"};
   const jobFeeds = [
-    {source: "taiwanjobs", park: "ctsp", label: "中科臺中園區", file: "taiwanjobs_ctsp_taichung_matches.json"},
-    {source: "taiwanjobs", park: "nantun", label: "南屯精密園區", file: "taiwanjobs_nantun_matches_enriched.json"}
+    cityFeed,
+    {park: "ctsp", label: "中科臺中園區", file: "taiwanjobs_ctsp_taichung_matches.json"},
+    {park: "nantun", label: "南屯精密園區", file: "taiwanjobs_nantun_matches_enriched.json"}
   ];
   const schemaVersion = 1;
   const storagePrefix = `smart_job_search:job-search:v${schemaVersion}:`;
@@ -392,6 +415,10 @@
   const savedFilters = readJobStorage("filters", value => value !== null && typeof value === "object" && !Array.isArray(value), {});
   let jobs = null;
   let submittedJobFilters = null;
+  let filteredJobs = [];
+  let showKeywordAssessment = false;
+  let jobPage = 1;
+  jobPageSize.value = readJobStorage("pageSize", value => ["20", "50", "100"].includes(value), "20");
 
   function showStorageStatus(message) {
     storageStatus.textContent = message;
@@ -490,11 +517,25 @@
     return term.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
   }
 
+  function jobWorkArea(job) {
+    let city;
+    for (const place of [job.detail_work_location, job.work_location, job.source_record?.CITYNAME]) {
+      const address = normalize(String(place ?? "")).replace(/\s+/g, "").replace(/^\d{3,6}/, "");
+      if (address.startsWith("台中市")) {
+        const district = address.slice(3).match(/^[\p{Script=Han}]{1,5}?區/u)?.[0];
+        if (district) return {inTaichung: true, district};
+        if (address.slice(3).startsWith("不限")) return {inTaichung: true, district: "臺中市不限"};
+        city = {inTaichung: true, district: ""};
+      } else if (!city && /^[\p{Script=Han}]{2,3}[縣市]/u.test(address)) {
+        const district = address.match(/^[\p{Script=Han}]{2,3}?[縣市]([\p{Script=Han}]{1,5}?[區鄉鎮市])/u)?.[1] ?? "";
+        return {inTaichung: false, district};
+      }
+    }
+    return city ?? {inTaichung: false, district: ""};
+  }
+
   function jobFilters(job) {
     const raw = job.source_record ?? {};
-    const district = [job.detail_work_location, job.work_location, raw.CITYNAME]
-      .map(place => String(place ?? "").match(/[\p{Script=Han}]{2,3}[縣市]\s*([\p{Script=Han}]{1,5}?[區鄉鎮市])/u)?.[1])
-      .find(Boolean) ?? "";
     const shifts = String(raw.WKTIME ?? "").split(/[、，,；;／/]/).map(value => value.trim()).filter(Boolean);
     if (shifts.some(value => value.includes("輪班"))) shifts.push("輪班");
     const salaryLabel = String(raw.SALARYCD ?? "").trim();
@@ -510,7 +551,8 @@
       [rule.key, exclusionState(clauses, rule.pattern)]
     ));
     return {
-      district, shifts, salaryType, clauses, exclusions,
+      ...jobWorkArea(job), shifts, salaryType, clauses, exclusions,
+      searchText: normalize(`${job.company_name} ${job.job_title}`),
       workType: String(raw.WK_TYPE ?? "").trim(),
       education: String(raw.EDGRDESC ?? "").trim(),
       experience: String(raw.EXPERIENCE ?? "").trim(),
@@ -519,12 +561,13 @@
     };
   }
 
-  function updateJobOptions() {
+  function updateJobOptions(cityDistricts) {
     for (const [name, key] of fieldOptions) {
       const select = jobFields[name];
       const options = new Set([...jobs.values()].flatMap(records =>
-        records.flatMap(({fields}) => fields[key])
+        records.flatMap(({feed, fields}) => name === "district" && !feed.park && !fields.inTaichung ? [] : fields[key])
       ).filter(Boolean));
+      if (name === "district") for (const district of cityDistricts) options.add(district);
       if (name === "salaryType") options.delete("negotiated");
       for (const value of [...options].sort((a, b) => a.localeCompare(b, "zh-Hant"))) {
         select.add(new Option(value, value));
@@ -532,7 +575,7 @@
     }
   }
 
-  function renderJobs() {
+  function applyJobFilters() {
     if (jobs === null || submittedJobFilters === null) return;
     const formData = submittedJobFilters;
     const filters = Object.fromEntries(formData);
@@ -546,7 +589,7 @@
     for (const [key, records] of jobs) {
       if (filters.favoritesOnly && !favorites.has(key)) continue;
       const scoped = records.filter(({feed, job, fields}) =>
-        (!filters.park || filters.park === feed.park) &&
+        (filters.park === "taichung" ? fields.inTaichung : Boolean(feed.park) && (!filters.park || filters.park === feed.park)) &&
         (!filters.confirmed || job.factory_match_status === confirmedStatus) &&
         (!filters.district || filters.district === fields.district) &&
         (!filters.workType || filters.workType === fields.workType) &&
@@ -555,7 +598,7 @@
         (!filters.shift || fields.shifts.includes(filters.shift)) &&
         (!salaryType || salaryType === fields.salaryType) &&
         (minimum === null || (fields.salaryMin !== null && fields.salaryMin >= minimum)) &&
-        jobTerms.every(term => normalize(`${job.company_name} ${job.job_title}`).includes(term))
+        jobTerms.every(term => fields.searchText.includes(term))
       );
       const excluded = scoped.some(({fields}) =>
         exclusions.some(key => fields.exclusions[key] === "yes") ||
@@ -567,31 +610,69 @@
       records.some(({job}) => job.factory_match_status === confirmedStatus)
     ).length;
     jobCount.textContent = `${matches.length} 筆 · ${confirmed} 筆已確認廠址`;
+    filteredJobs = matches;
+    showKeywordAssessment = excludedKeywords.length > 0;
+    renderJobPage();
+  }
+
+  function companyDetails(job) {
+    const details = element("details", "", "job-company-details");
+    details.append(element("summary", "公司明細"));
+    const values = job.company_match?.tax_registration ?? {};
+    const capital = String(values["資本額"] ?? "");
+    const fields = [
+      ["資本額", /^\d+$/.test(capital) ? `${capital.replace(/\B(?=(\d{3})+(?!\d))/g, ",")} 元` : capital],
+      ["統一編號", values["統一編號"] || job.employer_tax_id_lookup?.tax_id],
+      ["組織別", values["組織別名稱"]],
+      ["營業登記地址", values["營業地址"]],
+    ];
+    const list = element("dl", "");
+    for (const [label, value] of fields) {
+      list.append(element("dt", label), element("dd", value || "未提供"));
+    }
+    details.append(list);
+    return details;
+  }
+
+  function renderJobPage() {
+    const pageSize = Number(jobPageSize.value);
+    const pageCount = Math.max(1, Math.ceil(filteredJobs.length / pageSize));
+    jobPage = Math.min(jobPage, pageCount);
+    const start = (jobPage - 1) * pageSize;
+    const end = Math.min(start + pageSize, filteredJobs.length);
+    jobPagination.hidden = filteredJobs.length === 0;
+    jobPageInfo.textContent = `第 ${jobPage} / ${pageCount} 頁 · 第 ${start + 1}–${end} 筆`;
+    jobPrevious.disabled = jobPage === 1;
+    jobNext.disabled = jobPage === pageCount;
     jobResultsRegion.hidden = false;
     jobResults.replaceChildren(jobResults.tHead);
-    if (!matches.length) {
+    if (!filteredJobs.length) {
       const cell = jobResults.createTBody().insertRow().insertCell();
       cell.colSpan = jobResults.tHead.rows[0].cells.length;
       cell.textContent = "沒有符合條件的職缺。";
       return;
     }
-    for (const {key, records} of matches) {
+    for (const {key, records} of filteredJobs.slice(start, end)) {
       const {job} = records.find(({job}) => job.factory_match_status === confirmedStatus) ?? records[0];
       const group = jobResults.createTBody();
+      group.dataset.jobKey = key;
       for (const [index, {feed, fields, job: match}] of records.entries()) {
         const row = group.insertRow();
         if (index === 0) {
           const title = element("th", job.job_title);
           title.scope = "rowgroup";
           const company = element("td", job.company_name);
+          company.append(companyDetails(job));
           const location = element("td", job.detail_work_location || job.work_location || "未提供");
           for (const cell of [title, company, location]) {
             cell.rowSpan = records.length;
             row.append(cell);
           }
         }
-        row.insertCell().textContent = feed.label;
-        row.insertCell().append(element("span", match.factory_match_status, "tag"));
+        row.insertCell().textContent = feed.park ? feed.label : "—";
+        const factoryCell = row.insertCell();
+        if (match.factory_match_status) factoryCell.append(element("span", match.factory_match_status, "tag"));
+        else factoryCell.textContent = "—";
         const isConfirmed = match.factory_match_status === confirmedStatus;
         row.insertCell().textContent = isConfirmed && match.factory_phase ? match.factory_phase : "—";
         row.insertCell().textContent = isConfirmed && match.factory_site ? match.factory_site : "—";
@@ -599,7 +680,7 @@
         notes.className = "exclusion-summary";
         for (const [state, label] of [["yes", "有"], ["no", "無"], ["unknown", "未確認"]]) {
           const items = exclusionRules.filter(rule => fields.exclusions[rule.key] === state).map(rule => rule.label);
-          if (state === "unknown" && excludedKeywords.length && !fields.clauses.length) items.push("自訂關鍵字");
+          if (state === "unknown" && showKeywordAssessment && !fields.clauses.length) items.push("自訂關鍵字");
           if (items.length) notes.append(element("p", `${label}：${items.join("、")}`));
         }
         if (index === 0) {
@@ -616,7 +697,7 @@
             writeJobStorage("favorites", [...favorites]);
             updateFavoriteCount();
             if (!saved && submittedJobFilters.has("favoritesOnly")) {
-              renderJobs();
+              applyJobFilters();
               jobFields.favoritesOnly.focus();
             } else {
               setFavoriteButton(button, saved);
@@ -646,7 +727,21 @@
     if (jobs === null) return;
     submittedJobFilters = new FormData(jobsForm);
     saveJobFilters();
-    renderJobs();
+    jobPage = 1;
+    applyJobFilters();
+  });
+  jobPrevious.addEventListener("click", () => {
+    jobPage -= 1;
+    renderJobPage();
+  });
+  jobNext.addEventListener("click", () => {
+    jobPage += 1;
+    renderJobPage();
+  });
+  jobPageSize.addEventListener("change", () => {
+    writeJobStorage("pageSize", jobPageSize.value);
+    jobPage = 1;
+    renderJobPage();
   });
   function syncSalaryControl() {
     const negotiated = jobFields.salaryType.value === "negotiated";
@@ -660,8 +755,11 @@
   jobsForm.addEventListener("input", updateAndSaveJobFilters);
   jobsForm.addEventListener("reset", () => {
     submittedJobFilters = null;
+    filteredJobs = [];
+    jobPage = 1;
     jobResults.replaceChildren(jobResults.tHead);
     jobResultsRegion.hidden = true;
+    jobPagination.hidden = true;
     jobCount.textContent = "";
     setTimeout(updateAndSaveJobFilters, 0);
   });
@@ -674,11 +772,17 @@
       if (report.collection_complete === false || !Array.isArray(report.jobs)) {
         throw new Error("職缺資料不完整");
       }
-      return report.jobs.map(job => {
-        const id = String(job.hire_id ?? "").trim() || new URL(job.job_url).searchParams.get("HIRE_ID");
+      const records = report.jobs.map(job => {
+        const raw = job.source_record ?? {};
+        const jobUrl = job.job_url || raw.URL_QUERY;
+        const id = String(job.hire_id ?? "").trim() || new URL(jobUrl).searchParams.get("HIRE_ID");
         if (!id || !/^\d+$/.test(id)) throw new Error("職缺資料缺少有效 ID");
-        return {key: `${feed.source}:${id}`, feed, job, fields: jobFilters(job)};
+        return {key: `taiwanjobs:${id}`, feed, job: {
+          ...job, job_url: jobUrl, work_location: job.work_location || raw.CITYNAME,
+          company_name: job.company_name || raw.COMPNAME || "未提供", job_title: job.job_title || raw.OCCU_DESC || "未提供"
+        }};
       });
+      return {records, districts: (report.districts ?? []).map(item => item.district).filter(Boolean)};
     }));
     const failed = jobFeeds.filter((_, index) => loads[index].status === "rejected");
     if (failed.length) {
@@ -689,15 +793,23 @@
       jobCount.textContent = "職缺載入失敗";
       return;
     }
-    jobs = new Map();
-    for (const load of loads) {
+    const city = loads[0].status === "fulfilled" ? loads[0].value : {records: [], districts: []};
+    const cityJobs = new Map(city.records.map(({key, job}) => [key, job]));
+    const merged = new Map(city.records.map(({key, job, feed}) => [key, [{feed, job}]]));
+    for (const load of loads.slice(1)) {
       if (load.status !== "fulfilled") continue;
-      for (const record of load.value) {
-        if (!jobs.has(record.key)) jobs.set(record.key, []);
-        jobs.get(record.key).push(record);
+      for (const {key, job, feed} of load.value.records) {
+        const existing = merged.get(key);
+        const records = existing?.[0].feed.park ? existing : [];
+        if (records.some(record => record.feed === feed)) continue;
+        records.push({feed, job: {...cityJobs.get(key), ...job}});
+        merged.set(key, records);
       }
     }
-    updateJobOptions();
+    jobs = new Map([...merged].map(([key, records]) => [key, records.map(record => ({
+      ...record, fields: jobFilters(record.job)
+    }))]));
+    updateJobOptions(city.districts);
     restoreJobFilters();
     syncSalaryControl();
     jobCount.textContent = "";
