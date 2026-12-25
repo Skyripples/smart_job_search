@@ -1,58 +1,16 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2026-12-24T05:59:50+00:00",
+  "collected_at": "2026-12-25T05:56:52+00:00",
   "roster_company_count": 183,
-  "received_count": 176,
+  "received_count": 174,
   "limit_reached": false,
   "records_without_hire_id": 0,
   "collection_complete": true,
-  "matched_company_count": 15,
-  "matched_job_count": 20,
-  "confirmed_site_count": 19,
+  "matched_company_count": 13,
+  "matched_job_count": 18,
+  "confirmed_site_count": 17,
   "jobs": [
-    {
-      "matched_company_key": "捷力精密機械股份有限公司",
-      "company_name": "捷力精密機械股份有限公司",
-      "job_title": "品管專員",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14445515",
-      "factory_site": "捷力精密機械股份有限公司",
-      "factory_address": "臺中市南屯區春社里精科東路5號",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "品管專員",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "09",
-        "CJOB_NAME1": "品管／製造／環衛",
-        "CJOB2_COUNT": "090105",
-        "CJOB_NAME2": "品管檢驗人員",
-        "JOB_PERSON": "1",
-        "STOP_DATE": "20261231",
-        "JOB_DETAIL": "※視相關經驗能力敘薪※  1.進料檢驗 2.供應商評鑑考核輔導 3.成品檢驗、製程檢驗、出貨檢驗 4.CNC三軸、五軸加工測試 5.線上異常問題排除 6.儀器校驗管理 7.其他上級主管交辦事項",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "2年以上",
-        "WKTIME": "日班",
-        "SALARYCD": "依學經歷、證照核薪(每月經常性薪資達4萬元以上)",
-        "NT_L": "-",
-        "NT_U": "-",
-        "EDGRDESC": "專科",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14445515",
-        "COMPNAME": "捷力精密機械股份有限公司",
-        "TRANDATE": "20260716"
-      },
-      "hire_id": "14445515",
-      "detail_work_location": "台中市南屯區精科東路5號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
     {
       "matched_company_key": "合鎰技研股份有限公司",
       "company_name": "合鎰技研股份有限公司",
@@ -89,7 +47,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -239,7 +197,7 @@
         "CJOB_NAME2": "其它機械操作員",
         "JOB_PERSON": "3",
         "STOP_DATE": "20261231",
-        "JOB_DETAIL": "桶槽焊接機操作、組立、操作押出機",
+        "JOB_DETAIL": "桶槽焊接機操作、組立、操作押出機 工作時間：日班:自09時00分至18時00分",
         "CITYNAME": "台中市南屯區",
         "EXPERIENCE": "無",
         "WKTIME": "日班",
@@ -257,8 +215,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
-        "data_updated_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
+        "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -299,7 +257,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,49 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "鈺鎧科技股份有限公司",
-      "company_name": "鈺鎧科技股份有限公司",
-      "job_title": "操作工",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=13464&HIRE_ID=14887661",
-      "factory_site": "鈺鎧科技股份有限公司熱處理廠",
-      "factory_address": "臺中市南屯區精科東路15號3F",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "操作工",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100390",
-        "CJOB_NAME2": "其它機械操作員",
-        "JOB_PERSON": "100",
-        "STOP_DATE": "20261224",
-        "JOB_DETAIL": "熱爐操作及搬運(20公斤以上有輔助工具)(依職業安全衛生設施規則規定) 工作時間：日班:自08時30分至17時30分 休假方式:依公司規定:月休8日 供膳:提供1餐，每餐扣款:50元，餐費每月扣1,100元、供膳宿月扣5,000元",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "31500",
-        "NT_U": "34965",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=13464&HIRE_ID=14887661",
-        "COMPNAME": "鈺鎧科技股份有限公司",
-        "TRANDATE": "20261217"
-      },
-      "hire_id": "14887661",
-      "detail_work_location": "台中市南屯區文山里精科東路１５號3樓",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -425,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T22:25:26+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -467,7 +383,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T22:25:26+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -509,7 +425,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -551,49 +467,7 @@
       "factory_match_status": "未匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "陸豪科技有限公司",
-      "company_name": "陸豪科技有限公司",
-      "job_title": "操作工",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=859582&HIRE_ID=14887835",
-      "factory_site": "陸豪科技有限公司",
-      "factory_address": "臺中市南屯區精科南路99號5F之6",
-      "factory_phase": "二期（標準廠房）",
-      "source_record": {
-        "OCCU_DESC": "操作工",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100390",
-        "CJOB_NAME2": "其它機械操作員",
-        "JOB_PERSON": "8",
-        "STOP_DATE": "20261224",
-        "JOB_DETAIL": "切割、焊接、鑽孔、研磨、組裝",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "31500",
-        "NT_U": "38430",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=859582&HIRE_ID=14887835",
-        "COMPNAME": "陸豪科技有限公司",
-        "TRANDATE": "20261217"
-      },
-      "hire_id": "14887835",
-      "detail_work_location": "台中市南屯區春社里精科南路99號5樓之6",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -635,7 +509,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -677,7 +551,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -701,17 +575,17 @@
         "CJOB_NAME2": "機械組裝工",
         "JOB_PERSON": "2",
         "STOP_DATE": "20270111",
-        "JOB_DETAIL": "傳統車床組裝",
+        "JOB_DETAIL": "傳統車床組裝  115年度薪資是29500元整，116年1月1日起薪資調整至30900元整。",
         "CITYNAME": "台中市南屯區",
         "EXPERIENCE": "無",
         "WKTIME": "日班",
         "SALARYCD": "月薪",
-        "NT_L": "30000",
+        "NT_L": "30900",
         "NT_U": "35000",
         "EDGRDESC": "高職",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=120218&HIRE_ID=14806889",
         "COMPNAME": "威赫科技工業股份有限公司",
-        "TRANDATE": "20261111"
+        "TRANDATE": "20261224"
       },
       "hire_id": "14806889",
       "detail_work_location": "台中市南屯區精科中二路17號１樓",
@@ -719,7 +593,49 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
+        "data_updated_at": "2026-12-25T05:57:54+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "歐瑞斯科技有限公司",
+      "company_name": "歐瑞斯科技有限公司",
+      "job_title": "CNC車床技術人員",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
+      "factory_site": "歐瑞斯科技有限公司",
+      "factory_address": "臺中市南屯區精科六路13號",
+      "factory_phase": "一期",
+      "source_record": {
+        "OCCU_DESC": "CNC車床技術人員",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100114",
+        "CJOB_NAME2": "CNC車床技術人員",
+        "JOB_PERSON": "1",
+        "STOP_DATE": "20270228",
+        "JOB_DETAIL": "CNC車床工件加工",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "35000",
+        "NT_U": "-",
+        "EDGRDESC": "不拘",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
+        "COMPNAME": "歐瑞斯科技有限公司",
+        "TRANDATE": "20261209"
+      },
+      "hire_id": "14870871",
+      "detail_work_location": "台中市南屯區文山里精科六路１３號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-10T19:38:14+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -761,50 +677,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-24T06:00:55+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "歐瑞斯科技有限公司",
-      "company_name": "歐瑞斯科技有限公司",
-      "job_title": "CNC車床技術人員",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
-      "factory_site": "歐瑞斯科技有限公司",
-      "factory_address": "臺中市南屯區精科六路13號",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "CNC車床技術人員",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100114",
-        "CJOB_NAME2": "CNC車床技術人員",
-        "JOB_PERSON": "1",
-        "STOP_DATE": "20270228",
-        "JOB_DETAIL": "CNC車床工件加工",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "35000",
-        "NT_U": "-",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
-        "COMPNAME": "歐瑞斯科技有限公司",
-        "TRANDATE": "20261209"
-      },
-      "hire_id": "14870871",
-      "detail_work_location": "台中市南屯區文山里精科六路１３號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -845,16 +719,58 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
+        "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "捷力精密機械股份有限公司",
+      "company_name": "捷力精密機械股份有限公司",
+      "job_title": "品管專員",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14445515",
+      "factory_site": "捷力精密機械股份有限公司",
+      "factory_address": "臺中市南屯區春社里精科東路5號",
+      "factory_phase": "一期",
+      "source_record": {
+        "OCCU_DESC": "品管專員",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "09",
+        "CJOB_NAME1": "品管／製造／環衛",
+        "CJOB2_COUNT": "090105",
+        "CJOB_NAME2": "品管檢驗人員",
+        "JOB_PERSON": "1",
+        "STOP_DATE": "20261231",
+        "JOB_DETAIL": "※視相關經驗能力敘薪※  1.進料檢驗 2.供應商評鑑考核輔導 3.成品檢驗、製程檢驗、出貨檢驗 4.CNC三軸、五軸加工測試 5.線上異常問題排除 6.儀器校驗管理 7.其他上級主管交辦事項",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "2年以上",
+        "WKTIME": "日班",
+        "SALARYCD": "依學經歷、證照核薪(每月經常性薪資達4萬元以上)",
+        "NT_L": "-",
+        "NT_U": "-",
+        "EDGRDESC": "專科",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14445515",
+        "COMPNAME": "捷力精密機械股份有限公司",
+        "TRANDATE": "20260716"
+      },
+      "hire_id": "14445515",
+      "detail_work_location": "台中市南屯區精科東路5號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-10T19:38:14+00:00",
+        "last_confirmed_at": "2026-12-25T05:57:54+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2026-12-24T06:00:19+00:00",
+  "detail_verified_at": "2026-12-25T05:57:14+00:00",
   "detail_status_counts": {
-    "已匹配名冊廠址": 19,
+    "已匹配名冊廠址": 17,
     "未匹配名冊廠址": 1,
     "廠區待確認": 0,
     "頁面讀取失敗": 0
