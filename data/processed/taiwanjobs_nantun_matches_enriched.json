@@ -1,7 +1,7 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2026-12-26T05:49:57+00:00",
+  "collected_at": "2026-12-27T05:40:49+00:00",
   "roster_company_count": 183,
   "received_count": 163,
   "limit_reached": false,
@@ -47,7 +47,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -89,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +215,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -299,7 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -383,7 +383,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -425,7 +425,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -467,7 +467,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -509,50 +509,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-24T06:00:55+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "歐瑞斯科技有限公司",
-      "company_name": "歐瑞斯科技有限公司",
-      "job_title": "CNC車床技術人員",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
-      "factory_site": "歐瑞斯科技有限公司",
-      "factory_address": "臺中市南屯區精科六路13號",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "CNC車床技術人員",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100114",
-        "CJOB_NAME2": "CNC車床技術人員",
-        "JOB_PERSON": "1",
-        "STOP_DATE": "20270228",
-        "JOB_DETAIL": "CNC車床工件加工",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "35000",
-        "NT_U": "-",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
-        "COMPNAME": "歐瑞斯科技有限公司",
-        "TRANDATE": "20261209"
-      },
-      "hire_id": "14870871",
-      "detail_work_location": "台中市南屯區文山里精科六路１３號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -593,7 +551,49 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "歐瑞斯科技有限公司",
+      "company_name": "歐瑞斯科技有限公司",
+      "job_title": "CNC車床技術人員",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
+      "factory_site": "歐瑞斯科技有限公司",
+      "factory_address": "臺中市南屯區精科六路13號",
+      "factory_phase": "一期",
+      "source_record": {
+        "OCCU_DESC": "CNC車床技術人員",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100114",
+        "CJOB_NAME2": "CNC車床技術人員",
+        "JOB_PERSON": "1",
+        "STOP_DATE": "20270228",
+        "JOB_DETAIL": "CNC車床工件加工",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "35000",
+        "NT_U": "-",
+        "EDGRDESC": "不拘",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=2495093&HIRE_ID=14870871",
+        "COMPNAME": "歐瑞斯科技有限公司",
+        "TRANDATE": "20261209"
+      },
+      "hire_id": "14870871",
+      "detail_work_location": "台中市南屯區文山里精科六路１３號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-10T19:38:14+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -635,14 +635,14 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-26T05:51:00+00:00",
+        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2026-12-26T05:50:27+00:00",
+  "detail_verified_at": "2026-12-27T05:41:04+00:00",
   "detail_status_counts": {
     "已匹配名冊廠址": 15,
     "未匹配名冊廠址": 0,
