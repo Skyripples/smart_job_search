@@ -1,9 +1,9 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2026-12-27T05:40:49+00:00",
+  "collected_at": "2026-12-28T06:22:33+00:00",
   "roster_company_count": 183,
-  "received_count": 163,
+  "received_count": 161,
   "limit_reached": false,
   "records_without_hire_id": 0,
   "collection_complete": true,
@@ -47,7 +47,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -89,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +215,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -299,7 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -364,18 +364,18 @@
         "CJOB2_COUNT": "090222",
         "CJOB_NAME2": "電子設備組裝作業員",
         "JOB_PERSON": "3",
-        "STOP_DATE": "20261231",
+        "STOP_DATE": "20270131",
         "JOB_DETAIL": "1.電機、機械、電子產品配線、組裝、測試。 2.生產機台操作。 3.異常檢修與排除。  ※《本職缺為依「身心障礙權益保護法工作權保障法」比例進用規定，優先僱用身心障礙者》  ",
         "CITYNAME": "台中市南屯區",
         "EXPERIENCE": "無",
         "WKTIME": "日班",
         "SALARYCD": "月薪",
-        "NT_L": "30000",
+        "NT_L": "30900",
         "NT_U": "-",
         "EDGRDESC": "高中",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=34489&HIRE_ID=14792195",
         "COMPNAME": "大銀微系統股份有限公司",
-        "TRANDATE": "20261105"
+        "TRANDATE": "20261228"
       },
       "hire_id": "14792195",
       "detail_work_location": "台中市南屯區精科中路6號",
@@ -383,8 +383,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
+        "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -406,7 +406,7 @@
         "CJOB2_COUNT": "090222",
         "CJOB_NAME2": "電子設備組裝作業員",
         "JOB_PERSON": "3",
-        "STOP_DATE": "20261231",
+        "STOP_DATE": "20270131",
         "JOB_DETAIL": "無塵室環境、上下物料、機臺操作。  日班-07:50~20:00(休息時間10:00-10:15、12:00-13:00、15:00-15:15、17:20-18:00)  (實際工作不超過12小時)  ※《本職缺為依「身心障礙權益保護法工作權保障法」比例進用規定，優先僱用身心障礙者》    ",
         "CITYNAME": "台中市南屯區",
         "EXPERIENCE": "無",
@@ -417,7 +417,7 @@
         "EDGRDESC": "高職",
         "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=127544&HIRE_ID=14792233",
         "COMPNAME": "大立光電股份有限公司",
-        "TRANDATE": "20261116"
+        "TRANDATE": "20261228"
       },
       "hire_id": "14792233",
       "detail_work_location": "台中市南屯區精科路１１號",
@@ -425,8 +425,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
+        "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -467,92 +467,8 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "金盛元興業股份有限公司",
-      "company_name": "金盛元興業股份有限公司",
-      "job_title": "操作員",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=46314&HIRE_ID=14900095",
-      "factory_site": "金盛元興業股份有限公司",
-      "factory_address": "臺中市南屯區精科二路10號",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "操作員",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100390",
-        "CJOB_NAME2": "其它機械操作員",
-        "JOB_PERSON": "35",
-        "STOP_DATE": "20261230",
-        "JOB_DETAIL": "機台操作、生產作業、刀模治具更換、物料量測機台補正 工作時間：輪班:二班制；日班:自08時00分至17時00分；夜班:自20時00分至05時00分 核薪方式：月薪；(日班新臺幣31,500元至39,060元；夜班新臺幣37,800元至46,872元，不含加班費、各項獎金及津貼)",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "無",
-        "WKTIME": "日班、夜班、輪班二班制",
-        "SALARYCD": "月薪",
-        "NT_L": "31500",
-        "NT_U": "46872",
-        "EDGRDESC": "不拘",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=46314&HIRE_ID=14900095",
-        "COMPNAME": "金盛元興業股份有限公司",
-        "TRANDATE": "20261223"
-      },
-      "hire_id": "14900095",
-      "detail_work_location": "台中市南屯區文山里精科二路１０號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
-        "data_updated_at": "2026-12-24T06:00:55+00:00",
-        "status": "active",
-        "suspected_removed_at": null
-      }
-    },
-    {
-      "matched_company_key": "捷力精密機械股份有限公司",
-      "company_name": "捷力精密機械股份有限公司",
-      "job_title": "技術工程師",
-      "work_location": "台中市南屯區",
-      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14444189",
-      "factory_site": "捷力精密機械股份有限公司",
-      "factory_address": "臺中市南屯區春社里精科東路5號",
-      "factory_phase": "一期",
-      "source_record": {
-        "OCCU_DESC": "技術工程師",
-        "WK_TYPE": "全職",
-        "CJOB1_COUNT": "10",
-        "CJOB_NAME1": "技術／維修／操作",
-        "CJOB2_COUNT": "100390",
-        "CJOB_NAME2": "其它機械操作員",
-        "JOB_PERSON": "1",
-        "STOP_DATE": "20261231",
-        "JOB_DETAIL": " 1.\t售服客訴案件問題有效率並正確處理。 2.\t日異常管理項目執行。 3.\t技術文件建立維護。 4.\t協助研發新產品組裝及零組件導入執行。 5.\t主管與公司交辦事項處理。",
-        "CITYNAME": "台中市南屯區",
-        "EXPERIENCE": "1年以上",
-        "WKTIME": "日班",
-        "SALARYCD": "月薪",
-        "NT_L": "35000",
-        "NT_U": "40000",
-        "EDGRDESC": "專科",
-        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14444189",
-        "COMPNAME": "捷力精密機械股份有限公司",
-        "TRANDATE": "20260716"
-      },
-      "hire_id": "14444189",
-      "detail_work_location": "台中市南屯區精科東路5號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
-      "lifecycle": {
-        "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
-        "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -593,8 +509,92 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "捷力精密機械股份有限公司",
+      "company_name": "捷力精密機械股份有限公司",
+      "job_title": "技術工程師",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14444189",
+      "factory_site": "捷力精密機械股份有限公司",
+      "factory_address": "臺中市南屯區春社里精科東路5號",
+      "factory_phase": "一期",
+      "source_record": {
+        "OCCU_DESC": "技術工程師",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100390",
+        "CJOB_NAME2": "其它機械操作員",
+        "JOB_PERSON": "1",
+        "STOP_DATE": "20261231",
+        "JOB_DETAIL": " 1.\t售服客訴案件問題有效率並正確處理。 2.\t日異常管理項目執行。 3.\t技術文件建立維護。 4.\t協助研發新產品組裝及零組件導入執行。 5.\t主管與公司交辦事項處理。",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "1年以上",
+        "WKTIME": "日班",
+        "SALARYCD": "月薪",
+        "NT_L": "35000",
+        "NT_U": "40000",
+        "EDGRDESC": "專科",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=721966&HIRE_ID=14444189",
+        "COMPNAME": "捷力精密機械股份有限公司",
+        "TRANDATE": "20260716"
+      },
+      "hire_id": "14444189",
+      "detail_work_location": "台中市南屯區精科東路5號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-10T19:38:14+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
+        "data_updated_at": "2026-12-20T04:56:34+00:00",
+        "status": "active",
+        "suspected_removed_at": null
+      }
+    },
+    {
+      "matched_company_key": "金盛元興業股份有限公司",
+      "company_name": "金盛元興業股份有限公司",
+      "job_title": "操作員",
+      "work_location": "台中市南屯區",
+      "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=46314&HIRE_ID=14900095",
+      "factory_site": "金盛元興業股份有限公司",
+      "factory_address": "臺中市南屯區精科二路10號",
+      "factory_phase": "一期",
+      "source_record": {
+        "OCCU_DESC": "操作員",
+        "WK_TYPE": "全職",
+        "CJOB1_COUNT": "10",
+        "CJOB_NAME1": "技術／維修／操作",
+        "CJOB2_COUNT": "100390",
+        "CJOB_NAME2": "其它機械操作員",
+        "JOB_PERSON": "35",
+        "STOP_DATE": "20261230",
+        "JOB_DETAIL": "機台操作、生產作業、刀模治具更換、物料量測機台補正 工作時間：輪班:二班制；日班:自08時00分至17時00分；夜班:自20時00分至05時00分 核薪方式：月薪；(日班新臺幣31,500元至39,060元；夜班新臺幣37,800元至46,872元，不含加班費、各項獎金及津貼)",
+        "CITYNAME": "台中市南屯區",
+        "EXPERIENCE": "無",
+        "WKTIME": "日班、夜班、輪班二班制",
+        "SALARYCD": "月薪",
+        "NT_L": "31500",
+        "NT_U": "46872",
+        "EDGRDESC": "不拘",
+        "URL_QUERY": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=46314&HIRE_ID=14900095",
+        "COMPNAME": "金盛元興業股份有限公司",
+        "TRANDATE": "20261223"
+      },
+      "hire_id": "14900095",
+      "detail_work_location": "台中市南屯區文山里精科二路１０號",
+      "factory_park": "南屯精密機械科技創新園區",
+      "factory_match_status": "已匹配名冊廠址",
+      "lifecycle": {
+        "first_seen_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
+        "data_updated_at": "2026-12-24T06:00:55+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -635,14 +635,14 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-27T05:41:36+00:00",
+        "last_confirmed_at": "2026-12-28T06:25:56+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2026-12-27T05:41:04+00:00",
+  "detail_verified_at": "2026-12-28T06:22:46+00:00",
   "detail_status_counts": {
     "已匹配名冊廠址": 15,
     "未匹配名冊廠址": 0,
