@@ -2,7 +2,7 @@
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "postal_code_source": "https://www.post.gov.tw/post/internet/Postal/index.jsp?ID=2010108&city=%E8%87%BA%E4%B8%AD%E5%B8%82&pageType=result",
   "park": "中部科學園區－臺中園區",
-  "collected_at": "2026-12-30T06:18:50+00:00",
+  "collected_at": "2026-12-31T06:16:24+00:00",
   "roster_company_count": 109,
   "roster_site_count": 109,
   "districts": [
@@ -77,7 +77,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -122,7 +122,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -167,7 +167,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -212,7 +212,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -302,7 +302,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -347,7 +347,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -392,7 +392,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-30T06:19:00+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -437,7 +437,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -482,7 +482,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-30T06:19:00+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -527,7 +527,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -572,7 +572,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -617,7 +617,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -662,7 +662,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -707,7 +707,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -752,7 +752,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -797,7 +797,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -842,7 +842,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-18T05:18:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -887,7 +887,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -932,7 +932,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -977,7 +977,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1022,7 +1022,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1067,7 +1067,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1112,7 +1112,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-28T06:25:56+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1157,7 +1157,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1202,7 +1202,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1239,7 +1239,7 @@
         "TRANDATE": "20261222"
       },
       "hire_id": "14898291",
-      "detail_work_location": "台中市大雅區秀山里科雅路15、17、19、21號",
+      "detail_work_location": "",
       "factory_park": "",
       "factory_match_status": "廠區待確認",
       "query_districts": [
@@ -1247,8 +1247,8 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-23T05:59:03+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
-        "data_updated_at": "2026-12-23T05:59:03+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
+        "data_updated_at": "2026-12-31T06:16:47+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -1292,7 +1292,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1337,7 +1337,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1382,7 +1382,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1427,7 +1427,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1472,7 +1472,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -1517,7 +1517,7 @@
       ],
       "lifecycle": {
         "first_seen_at": "2026-12-12T14:12:53+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:39+00:00",
         "status": "active",
         "suspected_removed_at": null

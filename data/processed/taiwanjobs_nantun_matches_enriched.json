@@ -1,7 +1,7 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2026-12-30T06:17:59+00:00",
+  "collected_at": "2026-12-31T06:15:40+00:00",
   "roster_company_count": 183,
   "received_count": 149,
   "limit_reached": false,
@@ -9,7 +9,7 @@
   "collection_complete": true,
   "matched_company_count": 11,
   "matched_job_count": 16,
-  "confirmed_site_count": 16,
+  "confirmed_site_count": 15,
   "jobs": [
     {
       "matched_company_key": "捷力精密機械股份有限公司",
@@ -47,7 +47,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -89,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-29T07:02:48+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-29T07:02:48+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +215,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -299,7 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-29T07:02:48+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-29T07:02:48+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -383,7 +383,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -425,7 +425,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -467,7 +467,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -509,7 +509,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -551,7 +551,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -563,9 +563,9 @@
       "job_title": "操作員",
       "work_location": "台中市南屯區",
       "job_url": "https://job.taiwanjobs.gov.tw/Internet/jobwanted/JobDetail.aspx?EMPLOYER_ID=46314&HIRE_ID=14900095",
-      "factory_site": "金盛元興業股份有限公司",
-      "factory_address": "臺中市南屯區精科二路10號",
-      "factory_phase": "一期",
+      "factory_site": "廠區待確認",
+      "factory_address": "",
+      "factory_phase": "",
       "source_record": {
         "OCCU_DESC": "操作員",
         "WK_TYPE": "全職",
@@ -588,13 +588,13 @@
         "TRANDATE": "20261223"
       },
       "hire_id": "14900095",
-      "detail_work_location": "台中市南屯區文山里精科二路１０號",
-      "factory_park": "南屯精密機械科技創新園區",
-      "factory_match_status": "已匹配名冊廠址",
+      "detail_work_location": "",
+      "factory_park": "",
+      "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
-        "data_updated_at": "2026-12-24T06:00:55+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
+        "data_updated_at": "2026-12-31T06:16:47+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
@@ -635,7 +635,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -677,18 +677,18 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2026-12-30T06:19:00+00:00",
+        "last_confirmed_at": "2026-12-31T06:16:47+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2026-12-30T06:18:30+00:00",
+  "detail_verified_at": "2026-12-31T06:16:10+00:00",
   "detail_status_counts": {
-    "已匹配名冊廠址": 16,
+    "已匹配名冊廠址": 15,
     "未匹配名冊廠址": 0,
-    "廠區待確認": 0,
+    "廠區待確認": 1,
     "頁面讀取失敗": 0
   },
   "detail_read_failures": []
