@@ -1,7 +1,7 @@
 {
   "dataset_url": "https://data.gov.tw/dataset/44062",
   "request_url": "https://free.taiwanjobs.gov.tw/webservice_taipei/Webservice.ashx?zipno=408&count=1000&T=CSV",
-  "collected_at": "2027-01-01T06:49:36+00:00",
+  "collected_at": "2027-01-02T06:05:18+00:00",
   "roster_company_count": 183,
   "received_count": 149,
   "limit_reached": false,
@@ -47,7 +47,7 @@
       "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2027-01-01T06:52:49+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -89,7 +89,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-29T07:02:48+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-29T07:02:48+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -131,7 +131,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -173,7 +173,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -215,7 +215,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -257,7 +257,7 @@
       "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2027-01-01T06:52:49+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -299,7 +299,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-29T07:02:48+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-29T07:02:48+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -341,7 +341,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -383,7 +383,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -425,7 +425,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -467,7 +467,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-25T05:57:54+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -509,7 +509,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-28T06:25:56+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -551,7 +551,7 @@
       "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2027-01-01T06:52:49+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -593,7 +593,7 @@
       "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-24T06:00:55+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-31T06:16:47+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -635,7 +635,7 @@
       "factory_match_status": "已匹配名冊廠址",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2026-12-20T04:56:34+00:00",
         "status": "active",
         "suspected_removed_at": null
@@ -677,14 +677,14 @@
       "factory_match_status": "廠區待確認",
       "lifecycle": {
         "first_seen_at": "2026-12-10T19:38:14+00:00",
-        "last_confirmed_at": "2027-01-01T06:52:49+00:00",
+        "last_confirmed_at": "2027-01-02T06:06:33+00:00",
         "data_updated_at": "2027-01-01T06:52:49+00:00",
         "status": "active",
         "suspected_removed_at": null
       }
     }
   ],
-  "detail_verified_at": "2027-01-01T06:50:02+00:00",
+  "detail_verified_at": "2027-01-02T06:05:36+00:00",
   "detail_status_counts": {
     "已匹配名冊廠址": 11,
     "未匹配名冊廠址": 0,
